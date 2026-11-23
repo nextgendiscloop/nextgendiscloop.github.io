@@ -85,7 +85,7 @@ on the workshop date: <span class="hl">8th December 2026</span>.
         <tr>
             <td style="text-align: left; padding: 4px; border-left: 1px "> &nbsp;&nbsp;15:15~15:35 </td>
             <td style="text-align: left; padding: 4px 8px; border-left: 1px solid black;">Invited talk 4: 
-            <a href="https://www.turing.ac.uk/people/researchers/anna-scaife">Anna Scaife</a> </td>
+            <a>(to be announced)</a> </td>
         </tr>
         <tr>
             <td style="text-align: left; padding: 4px; border-left: 1px"> &nbsp;&nbsp;15:35~16:00 </td>
@@ -137,18 +137,6 @@ on the workshop date: <span class="hl">8th December 2026</span>.
             <img src="assets/img/google-scholar.jpg" alt="" style="width: 30px; height: auto;">
         </a>
         <a href="https://www.linkedin.com/in/andrew-howes-96b696a/">
-            <img src="assets/img/LinkedIn.jpg" alt="" style="width: 30px; height: auto;">
-        </a>
-    </td>
-    <td style="text-align:center; vertical-align: top">
-        <img src="assets/img/speaker-anna_scaife-square.jpg" height="170" width="170">
-        <br> <br> <a href="https://www.turing.ac.uk/people/researchers/anna-scaife">Anna Scaife</a> 
-        <br> Professor <br> University of Manchester 
-        <br> The Alan Turing Institute <div style="height: 0.5em;"></div>
-        <a href="https://scholar.google.com/citations?user=2BeLFVwAAAAJ&hl=en">
-            <img src="assets/img/google-scholar.jpg" alt="" style="width: 30px; height: auto;">
-        </a>
-        <a href="https://www.linkedin.com/in/anna-scaife-manchester/">
             <img src="assets/img/LinkedIn.jpg" alt="" style="width: 30px; height: auto;">
         </a>
     </td>
