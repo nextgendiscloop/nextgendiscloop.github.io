@@ -1,5 +1,9 @@
 .post-header {
-    margin-bottom: $vertical-spacing-unit;
+    min-height: 72px;
+    margin-bottom: 22px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
 }
 .post-list {
     margin: 0;
@@ -16,11 +20,16 @@
     font-size: 42px;
     letter-spacing: -1px;
     line-height: 1;
-    margin-bottom: 10px;
+    margin-bottom: 4px;
     margin-top: 0;
     // @include media-query($on-laptop) {
     //     font-size: 36px;
     // }
+}
+
+.post-description {
+    margin: 0;
+    line-height: 1.2;
 }
 .post-content {
     h2 {

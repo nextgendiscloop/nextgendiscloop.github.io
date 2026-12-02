@@ -13,11 +13,12 @@ social: true
 <!-- <td style="text-align:center"><img src="assets/img/workshop-votes.png" height="170"></td> <br />
 <td style="text-align:justify"><a href="https://bit.ly/bugs-orals">Vote Best Oral</a> | <a href="https://bit.ly/bugs-posters">Vote Best Poster</a></td> <br /> -->
 
-<p style="margin-top:-30px;font-size:large">ELLIS UnConference 2026 Workshop on December 8, at 14:00-16:00 in Paris</p>
+<p style="margin-top:-30px;font-size:large">ELLIS UnConference 2026 Workshop on December 8, at 14:00~16:00 in Paris</p>
 
 How will the design-build-test-learn loops be run and steered in scientific discovery and development work, given the machine learning advances in generative models, sequential decision making, experimental design, human-AI collaboration, and advances in AI4Science in multiple domains?
 
-### **Motivation and Scope** 
+### Motivation and Scope 
+{: #about}
 Generative model-based solutions have been rapidly transformed from passive tools into active collaborators in human decision-making and discovery. 
 AI-powered Design-Build-Test-Learn (DBTL) loops already generate hypotheses and candidate designs for scientific discovery, invoke computational tools, design experiments, and participate in increasingly automated laboratories, together with the human researcher in the loop. 
 The challenge is no longer in merely introducing or improving stand-alone AI models to improve efficiency of these individual DBTL stages, but in building a new generation of discovery loops. 
@@ -25,12 +26,15 @@ In the loops, AI *actively and adaptively* collaborates with the human decision 
 
 To be more specific, our workshop will focus on how generative models and AI-for-Science capabilities can best be coupled with 
 adaptive experimentation and human steering to optimise, automate, and coordinate complete DBTL discovery processes. 
-Workshop Questions (WQs) to be addressed include: 
-- **WQ1.** How can generative models be directed towards useful novel hypotheses, among the massive number of alternatives? 
-- **WQ2.** How can automatic experimental design be generalised to remain effective under model misspecification and to maximise downstream utility? 
-- **WQ3.** How can AI help scientists steer when they cannot yet fully specify the goal themselves?
+<span class="sl">Workshop Questions (WQs)</span> to be addressed include:
+{: .text-justify}
+<div class="submission-topic-grid submission-question-list">
+  <div><span class="sl">WQ1.</span> How can generative models be directed towards useful novel hypotheses, among the massive number of alternatives?</div>
+  <div><span class="sl">WQ2.</span> How can automatic experimental design be generalised to <span class="wq-case-group"><span class="wq-case-brace">{</span><span class="wq-case-lines"><span>remain effective under model misspecification and</span><span>maximise downstream utility?</span></span></span></div>
+  <div><span class="sl">WQ3.</span> How can AI help scientists steer when they cannot yet fully specify the goal themselves?</div>
+</div>
 
-All this needs to be done under uncertainty, and connected to existing models while improving them based on collected new evidence. 
+All this needs to be done under uncertainty, and connected to existing models while improving them based on collected new evidence.
 
 Addressing these challenges requires a genuinely interdisciplinary perspective. 
 Drawing on advances in both subfields of machine learning and AI for science across molecule discovery, health, and astronomy, 
@@ -41,67 +45,69 @@ generative modelling, interactive learning, reinforcement learning, AI for Scien
 experimental design, human-centred AI, and computational rationality, for AI-assisted discovery and development. 
 In particular, it will foster dialogue across multiple ELLIS Research Programmes, including *Interactive Learning and Interventional Representations*,
 *Human-centric Machine Learning*, and *Robust Machine Learning* while engaging closely with application-linked communities such as 
-*ELLIS Health*, *Machine Learning for Earth and Climate Sciences*, and *Machine Learning for Molecule Discovery*. 
+*ELLIS Health*, *Machine Learning for Earth and Climate Sciences*, and *Machine Learning for Molecule Discovery*.
 
 <div style="height: 0.5em;"></div>
 
-### **Program Schedule**
+### Program Schedule
+{: #program}
 
 The schedule is assigned to 
 <span class="hl">the afternoon session: 14:00 to 16:00</span>, 
 on the workshop date: <span class="hl">8th December 2026</span>.
 
-<table style="border-collapse: collapse; width: 100%; border-top: 2px solid black; border-bottom: 2px solid black;">
+<table style="border-collapse: collapse; width: 100%;">
     <thead>
         <tr style="border-bottom: 1px solid black;">
-            <th style="width: 110px; padding: 8px; text-align: left;"> &nbsp;Time</th>
-            <th style="padding: 8px; text-align: center; border-left: 1px solid black;">Event</th>
+            <th class="sl" style="width: 150px; padding: 12px 8px 12px 12px; text-align: left;"> &nbsp;Time</th>
+            <th class="sl" style="padding: 12px 8px 12px 40px; text-align: left;">Session</th>
         </tr>
     </thead>
     <tbody>
         <tr>
-            <td style="text-align: left; padding: 4px; border-left: 1px "> &nbsp;&nbsp;14:00 </td>
-            <td style="text-align: left; padding: 4px 8px; border-left: 1px solid black;">Opening</td>
+            <td style="text-align: left; padding: 12px 4px"> &nbsp;&nbsp;14:00 </td>
+            <td style="text-align: left; padding: 12px 8px 12px 40px;">Opening</td>
         </tr>
         <tr>
-            <td style="text-align: left; padding: 4px; border-left: 1px "> &nbsp;&nbsp;14:00~14:20 </td>
-            <td style="text-align: left; padding: 4px 8px; border-left: 1px solid black;">Invited talk 1: 
+            <td style="text-align: left; padding: 12px 4px"> &nbsp;&nbsp;14:00~14:20 </td>
+            <td style="text-align: left; padding: 12px 8px 12px 40px;">Invited talk 1: 
             <a href="https://amlab.science.uva.nl/people/MaxWelling">Max Welling</a> </td>
         </tr>
         <tr>
-            <td style="text-align: left; padding: 4px; border-left: 1px "> &nbsp;&nbsp;14:20~14:40 </td>
-            <td style="text-align: left; padding: 4px 8px; border-left: 1px solid black;">Invited talk 2: 
+            <td style="text-align: left; padding: 12px 4px"> &nbsp;&nbsp;14:20~14:40 </td>
+            <td style="text-align: left; padding: 12px 8px 12px 40px;">Invited talk 2: 
             <a href="https://www.stats.ox.ac.uk/people/tom-rainforth">Tom Rainforth</a> </td>
         </tr>
         <tr>
-            <td style="text-align: left; padding: 4px; border-left: 1px "> &nbsp;&nbsp;14:40~14:55 </td>
-            <td style="text-align: left; padding: 4px 8px; border-left: 1px solid black;"> Lightning talks: the authors of the three selected contributions </td>
+            <td style="text-align: left; padding: 12px 4px"> &nbsp;&nbsp;14:40~14:55 </td>
+            <td style="text-align: left; padding: 12px 8px 12px 40px;"> Lightning talks: the authors of the three selected contributions </td>
         </tr>        
         <tr>
-            <td style="text-align: left; padding: 4px; border-left: 1px "> &nbsp;&nbsp;14:55~15:15 </td>
-            <td style="text-align: left; padding: 4px 8px; border-left: 1px solid black;">Invited talk 3: 
+            <td style="text-align: left; padding: 12px 4px"> &nbsp;&nbsp;14:55~15:15 </td>
+            <td style="text-align: left; padding: 12px 8px 12px 40px;">Invited talk 3: 
             <a href="https://experts.exeter.ac.uk/41016-andrew-howes">Andrew Howes</a> </td>
         </tr>
         <tr>
-            <td style="text-align: left; padding: 4px; border-left: 1px "> &nbsp;&nbsp;15:15~15:35 </td>
-            <td style="text-align: left; padding: 4px 8px; border-left: 1px solid black;">Invited talk 4: 
+            <td style="text-align: left; padding: 12px 4px"> &nbsp;&nbsp;15:15~15:35 </td>
+            <td style="text-align: left; padding: 12px 8px 12px 40px;">Invited talk 4: 
             <a href="https://falling-walls.com/de/foundation/people/dagmar-kainmueller">Dagmar Kainmüller</a>, 
             the Aquatic Life Foundation Project</td>
         </tr>
         <tr>
-            <td style="text-align: left; padding: 4px; border-left: 1px"> &nbsp;&nbsp;15:35~16:00 </td>
-            <td style="text-align: left; padding: 4px 8px; border-left: 1px solid black;"> Panel discussion with speakers (moderator: <a href="https://www.stats.ox.ac.uk/~teh">Yee Whye Teh</a>)</td>
+            <td style="text-align: left; padding: 12px 4px"> &nbsp;&nbsp;15:35~16:00 </td>
+            <td style="text-align: left; padding: 12px 8px 12px 40px;"> Panel discussion with all invited speakers (moderator: <a href="https://www.stats.ox.ac.uk/~teh">Yee Whye Teh</a>)</td>
         </tr>
         <tr>
-            <td style="text-align: left; padding: 4px; border-left: 1px"> &nbsp;&nbsp;16:00 </td>
-            <td style="text-align: left; padding: 4px 8px; border-left: 1px solid black;"> Closing </td>
+            <td style="text-align: left; padding: 12px 4px"> &nbsp;&nbsp;16:00 </td>
+            <td style="text-align: left; padding: 12px 8px 12px 40px;"> Closing </td>
         </tr>
     </tbody>
 </table>
 
-<div style="height: 0.5em;"></div>
+<div style="height: 1.0em;"></div>
 
-### **Speakers**
+### Speakers
+{: #speakers}
 
 <table style="width:100%">
   <tr>
@@ -156,10 +162,9 @@ on the workshop date: <span class="hl">8th December 2026</span>.
   </tr>
   <tr></tr>
 </table>
-
 <div style="height: 0.5em;"></div>
 
-### **Panel Discussion**
+### Panel Discussion
 
 The panel discussion will bring together all speakers to address the questions WQ1-WQ3, 
  and the questions from the audience. 
@@ -168,78 +173,131 @@ providing the opportunity for participants to engage in the workshop.
 
 <div style="height: 0.5em;"></div>
 
-### **Call for Submissions**
+### Call for Submissions
+{: #submission}
 
 We invite non-archival submissions related to Workshop Questions WQ1–WQ3. Relevant areas include 
 
-- Generative modelling
-- Interactive learning
-- Reinforcement learning
-- AI for Science
-- Robust machine learning
-- Experimental design
-- Human-centred AI
-- Computational rationality, 
+<div class="submission-topic-grid">
+  <div>Generative modelling</div>
+  <div>Interactive learning</div>
+  <div>Reinforcement learning</div>
+  <div>AI for Science</div>
+  <div>Robust machine learning</div>
+  <div>Experimental design</div>
+  <div>Human-centred AI</div>
+  <div>Computational rationality,</div>
+</div>
 
 for AI-assisted discovery and development. We welcome methodological and application-focused contributions from 
 
-- Molecular discovery
-- Health
-- Astronomy
-- Earth and climate sciences
-- Other scientific domains.
+<div class="submission-topic-grid">
+  <div>Molecular discovery</div>
+  <div>Health</div>
+  <div>Astronomy</div>
+  <div>Earth and climate sciences</div>
+  <div>Other scientific domains.</div>
+</div>
 
 The review process is double-blind, submissions must be anonymised.
 Submissions should be either 
 
-1. **Abstracts** (up to 500 words), or
-2. **Short papers** (up to 4 pages), presenting preliminary results or emerging ideas. 
+1. <span class="sl">Abstracts</span> (up to 500 words), or
+2. <span class="sl">Short papers</span> (up to 4 pages), presenting preliminary results or emerging ideas. 
 
-References and optional appendices are not limited, but  
-papers will be judged by the merits of the main text. 
+References and optional appendices are not limited, but papers will be judged by the merits of the main text. 
+<br>
 Please submit the anonymised draft via
 
-* **Submission website:** <a href="https://openreview.net/group?id=ELLIS/2026/Workshop/NGDL&referrer=%5BHomepage%5D(%2F)#tab-your-consoles">**ELLIS 2026 Workshop NGDL**</a> (OpenReview).
+<ul style="list-style: none;">
+  <li><span class="sl">Submission website:</span> <a class="sl" href="https://openreview.net/group?id=ELLIS/2026/Workshop/NGDL&referrer=%5BHomepage%5D(%2F)#tab-your-consoles">ELLIS 2026 Workshop NGDL</a> (OpenReview).</li>
+</ul>
 
-Please use <a href="assets/template/Formatting_Instructions_For_NGDL_ELLIS_UnConference_2026.zip">**our LaTeX template**</a>, 
-with the option 
-    <span class="hl">\usepackage[dblblindworkshop]{ngdl_2026}</span> for submission and 
-    <span class="hl">\usepackage[dblblindworkshop, final]{ngdl_2026}</span> for a final version after acceptance. 
+Please use <a class="sl" href="assets/template/Formatting_Instructions_For_NGDL_ELLIS_UnConference_2026.zip">our LaTeX template</a>, 
+with the option
+<ul style="list-style: none;">
+  <li><span class="hl">\usepackage[dblblindworkshop]{ngdl_2026}</span> for submission and</li>
+  <li><span class="hl">\usepackage[dblblindworkshop, final]{ngdl_2026}</span> for a final version after acceptance.</li>
+</ul>
+     
+     
 All accepted submissions will be showcased in the poster session, 
+<br>
 and three selected contributions will be invited to give lightning talks. 
 
-#### **Important Dates and Deadlines**
+<div style="height: 0.5em;"></div>
 
-- **Submission deadline:** 4th November  2026 (anywhere on earth) 
-- **Author notification:** 12th November  2026 (anywhere on earth)
-- **Workshop date:** 8th December 2026. <span class="hl">Our session time: 14:00 to 16:00</span>.
- 
-#### **Accepted Submissions: Important Notes for Authors**
+### Dates and Deadlines
+{: #dates}
+
+<table style="border-collapse: collapse; width: 100%;">
+    <thead>
+        <tr style="border-bottom: 1px solid black;">
+            <th class="sl" style="width: 300px; padding: 12px 8px 12px 12px; text-align: left;"> &nbsp;Date</th>
+            <th class="sl" style="padding: 12px 8px 12px 40px; text-align: left;">Milestone</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td style="text-align: left; padding: 12px 4px"> &nbsp;&nbsp;&nbsp; 4 November  2026 </td>
+            <td style="text-align: left; padding: 12px 8px 12px 40px;">Submission deadline</td>
+        </tr>
+        <tr>
+            <td style="text-align: left; padding: 12px 4px"> &nbsp;&nbsp;12 November  2026 </td>
+            <td style="text-align: left; padding: 12px 8px 12px 40px;">Author notification</td>
+        </tr>
+        <tr>
+            <td style="text-align: left; padding: 12px 4px"> &nbsp;&nbsp;&nbsp; 1 December 2026 </td>
+            <td style="text-align: left; padding: 12px 8px 12px 40px;">Camera-ready deadline </td>
+        </tr>
+        <tr>
+            <td style="text-align: left; padding: 12px 4px"> &nbsp;&nbsp;&nbsp; 6 December 2026 </td>
+            <td style="text-align: left; padding: 12px 8px 12px 40px;">Last day for further paper revision </td>
+        </tr>
+        <tr>
+            <td style="text-align: left; padding: 12px 4px"> &nbsp;&nbsp;&nbsp; 8 December 2026 </td>
+            <td style="text-align: left; padding: 12px 8px 12px 40px;">Workshop date: <span class="hl">our session time: 14:00 to 16:00</span></td>
+        </tr>
+    </tbody>
+</table>
+
+Deadlines are subject to anywhere on earth time zone.
+
+<div style="height: 0.5em;"></div>
+
+### Accepted Submissions: Important Notes for Authors
+{: #authors}
+
 1. Please prepare and submit a camera-ready version of your paper with the authors’ names and details included by <span class="hl">1st December</span> 2026 (anywhere on earth), using the LaTex option <span class="hl">\usepackage[dblblindworkshop, final]{ngdl_2026}</span>. The accepted papers and abstracts are to be listed on this webpage after this due date. 
 2. You may also address the reviewers’ comments and make further updates to the paper until <span class="hl">6th December</span> 2026 (anywhere on earth). The accepted papers will be showcased through the links to be available on this webpage after this due date, unless the authors notify us otherwise.
 3. Please also make sure <span class="hl"> at least one of the authors register for the ELLIS UnConference</span>. Registration remains open and should be completed in advance on the <a href="https://ellisunconference2026.dakini-pco.com">website</a> below in order to attend the ELLIS UnConference and present your accepted submission at the workshop.
 4. Posters should be prepared and printed out with the authors' own responsibility. The poster session starts at 16:30 on the workshop date, 30min after our panel discussion. Prepare the poster with its size <span class="hl">A1, portrait (59.4 × 84.1 cm)</span>.   
 
-**Venue:** Palais des Congrès de Paris, Paris, France, in conjunction with <a href="https://ellis.eu/events/ellis-unconference-2026">ELLIS UnConference 2026</a>.
-<br>
-**Address:** 2 Place de la Porte Maillot, 75017 Paris.
-<br>
-**Registration:** Click <a href="https://ellisunconference2026.dakini-pco.com">ELLIS UnConference 2026 Registration</a> and follow the instructions.
+<div style="height: 0.5em;"></div>
 
-#### **Additional Information on ELLIS UnConference**
+### Information on ELLIS UnConference
+{: #info}
 
-**Badges:**
+<span class="sl">Venue:</span> Palais des Congrès de Paris, Paris, France, in conjunction with <a href="https://ellis.eu/events/ellis-unconference-2026">ELLIS UnConference 2026</a>.
+<br>
+<span class="sl">Address:</span> 2 Place de la Porte Maillot, 75017 Paris.
+<br>
+<span class="sl">Registration:</span> Click <a href="https://ellisunconference2026.dakini-pco.com">ELLIS UnConference 2026 Registration</a> and follow the instructions.
+<span class="sl">Badges:</span>
 ELLIS UnConference badges are handed out at the entrance from 08:00. 
 <br>
-**Arrival:** To avoid long queues, please arrive between 08:00 and 08:30 rather than right before the opening remarks at 08:30.
+<span class="sl">Arrival:</span> To avoid long queues, please arrive between 08:00 and 08:30 rather than right before the opening remarks at 08:30.
 
-For any questions, please reach out to: <a href="mailto:nextgendiscloop@gmail.com">nextgendiscloop@gmail.com</a>; <br>
+### Contact
+
+For any questions, please reach out to: <a id="contact" href="mailto:nextgendiscloop@gmail.com">nextgendiscloop@gmail.com</a>; <br>
 for more details of the event, please check <a href="https://ellis.eu/events/ellis-unconference-2026">ELLIS UnConference 2026</a>. 
 
 
 <div style="height: 0.5em;"></div>
 
 ### **Organising Team**
+{: #organizers}
 
 #### **ELLIS Robust ML Program**
 
@@ -346,12 +404,13 @@ ELLIS Interactive Learning and Interventional Representation program.
 <div style="height: 0.5em;"></div>
 
 ### **Acknowledgements**
+{: #acknowledgements}
 
 This work was supported by _The Centre for AI Fundamentals, Manchester_,
 _the UKRI Turing AI World-Leading Researcher Fellowship [EP/W002973/1]_,
 and _EU (ERC ODD-ML 101201120)_ *.
 
-<table>
+<table id="sponsors">
   <tr style="border: none; spacing: none"> 
     <td style="text-align:center; border: none; spacing: none"><a href="https://www.ai-fun.manchester.ac.uk"><img src="assets/img/inst-AI-fun.png" height="100"></a></td>
     <td style="text-align:center; border: none; spacing: none"><a href="https://www.ukri.org"><img src="assets/img/inst-UKRI-square.png" height="100"></a></td>
@@ -368,10 +427,11 @@ Neither the European Union nor the granting authority can be held responsible fo
 <div style="height: 0.5em;"></div>
 
 ### **FAQ**
+{: #FAQs}
 
-* <span style="font-weight: bold;color:#6666ff">Do contributions need to be unpublished?</span>
+* <span style="color:#6666ff"><span class="sl">Do contributions need to be unpublished?</span></span>
 <br> No, it is not necessary, we welcome any submissions within the scope of the workshop.
 
 
-* <span style="font-weight: bold;color:#6666ff">Can the submissions be opinion papers to spark workshop discussion?</span> 
+* <span style="color:#6666ff"><span class="sl">Can the submissions be opinion papers to spark workshop discussion?</span></span> 
 <br> Yes, the opinion papers are very welcome, and will be assessed by the reviewers on their contribution and alignment of scope with the workshop.  
