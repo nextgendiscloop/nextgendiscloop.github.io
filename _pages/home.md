@@ -261,7 +261,9 @@ and three selected contributions will be invited to give lightning talks.
     </tbody>
 </table>
 
-Deadlines are subject to anywhere on earth time zone.
+<div style="height: 1.0em;"></div>
+
+All deadlines are subject to anywhere on earth time zone.
 
 <div style="height: 0.5em;"></div>
 
