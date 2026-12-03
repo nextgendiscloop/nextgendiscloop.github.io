@@ -332,33 +332,33 @@ All deadlines are subject to anywhere on earth time zone.
 #### Accepted Papers and Abstracts
 {: #papers}
 
-1. <span class="sl accepted-paper-title">Stein Diffusion Guidance: Training-Free Posterior Correction for Sampling Beyond High-Density Regions</span><br>
+1. <a href="https://openreview.net/forum?id=qGAcrawS1J" target="_blank" rel="noopener noreferrer"><span class="sl accepted-paper-title">Stein Diffusion Guidance: Training-Free Posterior Correction for Sampling Beyond High-Density Regions</span></a><br>
    Van Khoa Nguyen, Lionel Blondé, and Alexandros Kalousis
-2. <span class="sl accepted-paper-title">Automatic Configuration of LLM-Generated Component Libraries Improves Automatic Algorithm Discovery</span><br>
+2. <a href="https://openreview.net/forum?id=KuWsjQzM3R" target="_blank" rel="noopener noreferrer"><span class="sl accepted-paper-title">Automatic Configuration of LLM-Generated Component Libraries Improves Automatic Algorithm Discovery</span></a><br>
    Guorui Quan, Raúl Martín-Santamaría, and Manuel López-Ibáñez
-3. <span class="sl accepted-paper-title">Provenance is cheap, intent is not: a preliminary audit of a language-model agent over a verified pharmacokinetic engine</span><br>
+3. <a href="https://openreview.net/forum?id=o28FU61DJX" target="_blank" rel="noopener noreferrer"><span class="sl accepted-paper-title">Provenance is cheap, intent is not: a preliminary audit of a language-model agent over a verified pharmacokinetic engine</span></a><br>
    Abdallah Ragued and Ilias El badaoui
-4. <span class="sl accepted-paper-title">Steering Flexible-Size Molecular Generation via RL on Trans-Dimensional Flows</span><br>
+4. <a href="https://openreview.net/forum?id=uXLOzXDzyR" target="_blank" rel="noopener noreferrer"><span class="sl accepted-paper-title">Steering Flexible-Size Molecular Generation via RL on Trans-Dimensional Flows</span></a><br>
    Adrien Goldszal, Malte Franke, and Andreas Krause
-5. <span class="sl accepted-paper-title">Prior Beliefs as Virtual Observations for Amortized Surrogates</span><br>
+5. <a href="https://openreview.net/forum?id=L0sQqc3ID0" target="_blank" rel="noopener noreferrer"><span class="sl accepted-paper-title">Prior Beliefs as Virtual Observations for Amortized Surrogates</span></a><br>
    Nasrulloh Loka, Cen-You Li, and Luigi Acerbi
-6. <span class="sl accepted-paper-title">Parent-of-Origin Attribution via Identified Parental Representations from Sibling Comparison</span><br>
+6. <a href="https://openreview.net/forum?id=vctFlJLxO9" target="_blank" rel="noopener noreferrer"><span class="sl accepted-paper-title">Parent-of-Origin Attribution via Identified Parental Representations from Sibling Comparison</span></a><br>
    Zhang Wan, Dmitry Kangin, and Samuel Kaski
-7. <span class="sl accepted-paper-title">Amortized Batch Black-box Optimization with Privileged Information</span><br>
+7. <a href="https://openreview.net/forum?id=cyb8cFu0cu" target="_blank" rel="noopener noreferrer"><span class="sl accepted-paper-title">Amortized Batch Black-box Optimization with Privileged Information</span></a><br>
    Quoc-Anh Hoang Nguyen, Xinyu Zhang, Daolang Huang, Julien Martinelli, and Samuel Kaski
-8. <span class="sl accepted-paper-title">BANmyBED: Batched, Amortized and Non-myopic Bayesian Experimental Design for Lab-in-the-Loop CRISPR Screens</span><br>
+8. <a href="https://openreview.net/forum?id=bXbaHRjwyV" target="_blank" rel="noopener noreferrer"><span class="sl accepted-paper-title">BANmyBED: Batched, Amortized and Non-myopic Bayesian Experimental Design for Lab-in-the-Loop CRISPR Screens</span></a><br>
    Raphaël Rubrice, Xiaotong Fu, Alessandro Palma, Lorenzo Consoli, Fabian J Theis, and Guy Wolf
-9. <span class="sl accepted-paper-title">Scoring each decision, not just the loop: testing agents’ scientific judgement in simulation discovery loops</span><br>
+9. <a href="https://openreview.net/forum?id=LAee56e4tJ" target="_blank" rel="noopener noreferrer"><span class="sl accepted-paper-title">Scoring each decision, not just the loop: testing agents’ scientific judgement in simulation discovery loops</span></a><br>
    Rohit Pillai, Andreas Hermann, Marcin Kirsz, Thejas Hulikal Chakrapani, and Fengxiang He
-10. <span class="sl accepted-paper-title">Semi-Automatic Construction and Evaluation of a Botanical Knowledge Graph from Multilingual Texts and Herbarium Images</span><br>
+10. <a href="https://openreview.net/forum?id=KIWf0hPBau" target="_blank" rel="noopener noreferrer"><span class="sl accepted-paper-title">Semi-Automatic Construction and Evaluation of a Botanical Knowledge Graph from Multilingual Texts and Herbarium Images</span></a><br>
    Jintao Ma, nicolas turenne, Thomas Haevermans, Eric Chenin, and Edi Prifti
-11. <span class="sl accepted-paper-title">Active learning sampling with high-throughput sample fabrication</span><br>
+11. <a href="https://openreview.net/forum?id=SZEkDc3WWo" target="_blank" rel="noopener noreferrer"><span class="sl accepted-paper-title">Active learning sampling with high-throughput sample fabrication</span></a><br>
    Armi Tiihonen, Alexander E. Siemenn, Jackson Kay, Brianna Adewinmbi, Basita Das, Eunice I Aissi, and Tonio Buonassisi
-12. <span class="sl accepted-paper-title">Goal–Discovery Co-Formation: Scientific Exploration Without Requiring Objective Convergence</span><br>
+12. <a href="https://openreview.net/forum?id=aQDweCKBe9" target="_blank" rel="noopener noreferrer"><span class="sl accepted-paper-title">Goal–Discovery Co-Formation: Scientific Exploration Without Requiring Objective Convergence</span></a><br>
    Towako Ikegami
-13. <span class="sl accepted-paper-title">Future Discovery Loops with World Models of the Human</span><br>
+13. <a href="https://openreview.net/forum?id=tFYqzah1lN" target="_blank" rel="noopener noreferrer"><span class="sl accepted-paper-title">Future Discovery Loops with World Models of the Human</span></a><br>
    Harry Findlay and Andrew Howes
-14. <span class="sl accepted-paper-title">Propose to Learn, Learn to Propose: Evaluability-Aware Assistance under Bounded Rationality</span><br>
+14. <a href="https://openreview.net/forum?id=RCIm72AjdZ" target="_blank" rel="noopener noreferrer"><span class="sl accepted-paper-title">Propose to Learn, Learn to Propose: Evaluability-Aware Assistance under Bounded Rationality</span></a><br>
    Yifan Zhu, Sammie Katt, and Samuel Kaski
 {: #accepted-papers-list}
 
