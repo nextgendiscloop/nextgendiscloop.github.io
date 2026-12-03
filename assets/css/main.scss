@@ -46,7 +46,7 @@ html {
 }
 
 :target {
-  scroll-margin-top: 56px;
+  scroll-margin-top: 96px;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -193,3 +193,17 @@ h2 strong, h3 strong, h4 strong {
   align-items: baseline;
 }
 
+#important-notes-list,
+#accepted-papers-list {
+  line-height: 1.5;
+  padding-left: 1em;
+}
+
+#important-notes-list > li,
+#accepted-papers-list > li {
+  margin-bottom: 0.5em;
+}
+
+.accepted-paper-title {
+  color: #2e7d32;
+}

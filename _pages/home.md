@@ -318,13 +318,49 @@ All deadlines are subject to anywhere on earth time zone.
 
 <div style="height: 0.5em;"></div>
 
-### Accepted Submissions: Important Notes for Authors
+### Accepted Submissions
+
+#### Important Notes for Authors
 {: #authors}
 
 1. Please prepare and submit a camera-ready version of your paper with the authors’ names and details included by <span class="hl">1st December</span> 2026 (anywhere on earth), using the LaTex option <span class="hl">\usepackage[dblblindworkshop, final]{ngdl_2026}</span>. The accepted papers and abstracts are to be listed on this webpage after this due date. 
 2. You may also address the reviewers’ comments and make further updates to the paper until <span class="hl">6th December</span> 2026 (anywhere on earth). The accepted papers will be showcased through the links to be available on this webpage after this due date, unless the authors notify us otherwise.
 3. Please also make sure <span class="hl"> at least one of the authors register for the ELLIS UnConference</span>. Registration remains open and should be completed in advance on the <a href="https://ellisunconference2026.dakini-pco.com">website</a> below in order to attend the ELLIS UnConference and present your accepted submission at the workshop.
 4. Posters should be prepared and printed out with the authors' own responsibility. The poster session starts at 16:30 on the workshop date, 30min after our panel discussion. Prepare the poster with its size <span class="hl">A1, portrait (59.4 × 84.1 cm)</span>.   
+{: #important-notes-list}
+
+#### Accepted Papers and Abstracts
+{: #papers}
+
+1. <span class="sl accepted-paper-title">Stein Diffusion Guidance: Training-Free Posterior Correction for Sampling Beyond High-Density Regions</span><br>
+   Van Khoa Nguyen, Lionel Blondé, and Alexandros Kalousis
+2. <span class="sl accepted-paper-title">Automatic Configuration of LLM-Generated Component Libraries Improves Automatic Algorithm Discovery</span><br>
+   Guorui Quan, Raúl Martín-Santamaría, and Manuel López-Ibáñez
+3. <span class="sl accepted-paper-title">Provenance is cheap, intent is not: a preliminary audit of a language-model agent over a verified pharmacokinetic engine</span><br>
+   Abdallah Ragued and Ilias El badaoui
+4. <span class="sl accepted-paper-title">Steering Flexible-Size Molecular Generation via RL on Trans-Dimensional Flows</span><br>
+   Adrien Goldszal, Malte Franke, and Andreas Krause
+5. <span class="sl accepted-paper-title">Prior Beliefs as Virtual Observations for Amortized Surrogates</span><br>
+   Nasrulloh Loka, Cen-You Li, and Luigi Acerbi
+6. <span class="sl accepted-paper-title">Parent-of-Origin Attribution via Identified Parental Representations from Sibling Comparison</span><br>
+   Zhang Wan, Dmitry Kangin, and Samuel Kaski
+7. <span class="sl accepted-paper-title">Amortized Batch Black-box Optimization with Privileged Information</span><br>
+   Quoc-Anh Hoang Nguyen, Xinyu Zhang, Daolang Huang, Julien Martinelli, and Samuel Kaski
+8. <span class="sl accepted-paper-title">BANmyBED: Batched, Amortized and Non-myopic Bayesian Experimental Design for Lab-in-the-Loop CRISPR Screens</span><br>
+   Raphaël Rubrice, Xiaotong Fu, Alessandro Palma, Lorenzo Consoli, Fabian J Theis, and Guy Wolf
+9. <span class="sl accepted-paper-title">Scoring each decision, not just the loop: testing agents’ scientific judgement in simulation discovery loops</span><br>
+   Rohit Pillai, Andreas Hermann, Marcin Kirsz, Thejas Hulikal Chakrapani, and Fengxiang He
+10. <span class="sl accepted-paper-title">Semi-Automatic Construction and Evaluation of a Botanical Knowledge Graph from Multilingual Texts and Herbarium Images</span><br>
+   Jintao Ma, nicolas turenne, Thomas Haevermans, Eric Chenin, and Edi Prifti
+11. <span class="sl accepted-paper-title">Active learning sampling with high-throughput sample fabrication</span><br>
+   Armi Tiihonen, Alexander E. Siemenn, Jackson Kay, Brianna Adewinmbi, Basita Das, Eunice I Aissi, and Tonio Buonassisi
+12. <span class="sl accepted-paper-title">Goal–Discovery Co-Formation: Scientific Exploration Without Requiring Objective Convergence</span><br>
+   Towako Ikegami
+13. <span class="sl accepted-paper-title">Future Discovery Loops with World Models of the Human</span><br>
+   Harry Findlay and Andrew Howes
+14. <span class="sl accepted-paper-title">Propose to Learn, Learn to Propose: Evaluability-Aware Assistance under Bounded Rationality</span><br>
+   Yifan Zhu, Sammie Katt, and Samuel Kaski
+{: #accepted-papers-list}
 
 <div style="height: 0.5em;"></div>
 
@@ -477,7 +513,24 @@ or the European Research Council Executive Agency.
 Neither the European Union nor the granting authority can be held responsible for them.
 </p>
 
-<div style="height: 0.5em;"></div>
+### **Reviewers**
+
+We sincerely appreciate the reviewers listed below for reviewing, evaluating, and commenting on the submissions. 
+
+<div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); column-gap: 1em; row-gap: 0.5em; text-align: left;">
+  <a style="padding-left: 2em;" href="https://openreview.net/profile?id=~Arpita_Soni1">Arpita Soni</a>
+  <a href="https://openreview.net/profile?id=~Chirag_Arora1">Chirag Arora</a>
+  <a href="https://openreview.net/profile?id=~Dylan_R_Ashley1">Dylan R. Ashley</a>
+  <a href="https://openreview.net/profile?id=~Ioar_Casado_Telletxea1">Ioar Casado Telletxea</a>
+  <a style="padding-left: 2em;" href="https://openreview.net/profile?id=~Rishi_Agarwal1">Rishi Agarwal</a>
+  <a href="https://openreview.net/profile?id=~Roussel_Desmond_Nzoyem1">Roussel Desmond Nzoyem</a>
+  <a href="https://openreview.net/profile?id=~Sarath_Sivaprasad2">Sarath Sivaprasad</a>
+  <a href="https://openreview.net/profile?id=~Xingyuan_Zhang1">Xingyuan Zhang</a>
+  <a style="padding-left: 2em;" href="https://openreview.net/profile?id=~Xinyu_Zhang41">Xinyu Zhang</a>
+  <a href="https://openreview.net/profile?id=~Yasir_Zubayr_Barlas1">Yasir Zubayr Barlas</a>
+</div>
+
+<div style="height: 1.0em;"></div>
 
 ### **FAQ**
 {: #FAQs}
