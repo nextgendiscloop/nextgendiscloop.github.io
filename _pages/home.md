@@ -52,54 +52,68 @@ In particular, it will foster dialogue across multiple ELLIS Research Programmes
 ### Program Schedule
 {: #program}
 
-The schedule is assigned to 
-<span class="hl">the afternoon session: 14:00 to 16:00</span>, 
+All the schedule below are assigned to
+<ul style="list-style: none;">
+  <li><span class="sl">the afternoon and poster sessions:</span> <span class="hl">14:00 to 18:30</span> at the same room, <span class="hl">Room 341</span></li>
+</ul>
 on the workshop date: <span class="hl">8th December 2026</span>.
 
-<table style="border-collapse: collapse; width: 100%;">
+<table class="program-schedule-table" style="border-collapse: collapse; width: 100%;">
     <thead>
         <tr style="border-bottom: 1px solid black;">
-            <th class="sl" style="width: 150px; padding: 12px 8px 12px 12px; text-align: left;"> &nbsp;Time</th>
-            <th class="sl" style="padding: 12px 8px 12px 40px; text-align: left;">Session</th>
+            <th class="sl" style="width: 150px; padding: 9px 8px 9px 12px; text-align: left;"> &nbsp;Time</th>
+            <th class="sl" style="padding: 9px 8px 9px 40px; text-align: left;">Session</th>
         </tr>
     </thead>
     <tbody>
         <tr>
-            <td style="text-align: left; padding: 12px 4px"> &nbsp;&nbsp;14:00 </td>
-            <td style="text-align: left; padding: 12px 8px 12px 40px;">Opening</td>
+            <td style="text-align: left; padding: 9px 4px"> &nbsp;&nbsp;14:00 </td>
+            <td style="text-align: left; padding: 9px 8px 9px 40px;">Opening</td>
         </tr>
         <tr>
-            <td style="text-align: left; padding: 12px 4px"> &nbsp;&nbsp;14:00~14:20 </td>
-            <td style="text-align: left; padding: 12px 8px 12px 40px;">Invited talk 1: 
+            <td style="text-align: left; padding: 9px 4px"> &nbsp;&nbsp;14:00~14:20 </td>
+            <td style="text-align: left; padding: 9px 8px 9px 40px;">Invited talk 1: 
             <a href="https://amlab.science.uva.nl/people/MaxWelling">Max Welling</a> </td>
         </tr>
         <tr>
-            <td style="text-align: left; padding: 12px 4px"> &nbsp;&nbsp;14:20~14:40 </td>
-            <td style="text-align: left; padding: 12px 8px 12px 40px;">Invited talk 2: 
-            <a href="https://www.stats.ox.ac.uk/people/tom-rainforth">Tom Rainforth</a> </td>
+            <td style="text-align: left; padding: 9px 4px"> &nbsp;&nbsp;14:20~14:40 </td>
+            <td style="text-align: left; padding: 9px 8px 9px 40px;">
+                <div class="schedule-talk-grid">
+                    <span>Invited talk 2:</span>
+                    <span><a href="https://www.stats.ox.ac.uk/people/tom-rainforth">Tom Rainforth</a>, Target Actions, Not Uncertainty:<br>a New Framework for Bayesian Experimental Design</span>
+                </div>
+            </td>
         </tr>
         <tr>
-            <td style="text-align: left; padding: 12px 4px"> &nbsp;&nbsp;14:40~14:55 </td>
-            <td style="text-align: left; padding: 12px 8px 12px 40px;"> Lightning talks: the authors of the three selected contributions </td>
+            <td style="text-align: left; padding: 9px 4px"> &nbsp;&nbsp;14:40~14:55 </td>
+            <td style="text-align: left; padding: 9px 8px 9px 40px;"> Lightning talks: the authors of the three selected contributions </td>
         </tr>        
         <tr>
-            <td style="text-align: left; padding: 12px 4px"> &nbsp;&nbsp;14:55~15:15 </td>
-            <td style="text-align: left; padding: 12px 8px 12px 40px;">Invited talk 3: 
+            <td style="text-align: left; padding: 9px 4px"> &nbsp;&nbsp;14:55~15:15 </td>
+            <td style="text-align: left; padding: 9px 8px 9px 40px;">Invited talk 3: 
             <a href="https://experts.exeter.ac.uk/41016-andrew-howes">Andrew Howes</a> </td>
         </tr>
         <tr>
-            <td style="text-align: left; padding: 12px 4px"> &nbsp;&nbsp;15:15~15:35 </td>
-            <td style="text-align: left; padding: 12px 8px 12px 40px;">Invited talk 4: 
+            <td style="text-align: left; padding: 9px 4px"> &nbsp;&nbsp;15:15~15:35 </td>
+            <td style="text-align: left; padding: 9px 8px 9px 40px;">Invited talk 4: 
             <a href="https://falling-walls.com/de/foundation/people/dagmar-kainmueller">Dagmar Kainmüller</a>, 
-            the Aquatic Life Foundation Project</td>
+            The Aquatic Life Foundation Project</td>
         </tr>
         <tr>
-            <td style="text-align: left; padding: 12px 4px"> &nbsp;&nbsp;15:35~16:00 </td>
-            <td style="text-align: left; padding: 12px 8px 12px 40px;"> Panel discussion with all invited speakers (moderator: <a href="https://www.stats.ox.ac.uk/~teh">Yee Whye Teh</a>)</td>
+            <td style="text-align: left; padding: 9px 4px"> &nbsp;&nbsp;15:35~16:00 </td>
+            <td style="text-align: left; padding: 9px 8px 9px 40px;"> Panel discussion with all invited speakers (moderator: <a href="https://www.stats.ox.ac.uk/~teh">Yee Whye Teh</a>)</td>
         </tr>
         <tr>
-            <td style="text-align: left; padding: 12px 4px"> &nbsp;&nbsp;16:00 </td>
-            <td style="text-align: left; padding: 12px 8px 12px 40px;"> Closing </td>
+            <td style="text-align: left; padding: 9px 4px"> &nbsp;&nbsp;16:00~16:30 </td>
+            <td style="text-align: left; padding: 9px 8px 9px 40px;"> Coffee Break </td>
+        </tr>
+        <tr>
+            <td style="text-align: left; padding: 9px 4px"> &nbsp;&nbsp;16:30–18:30 </td>
+            <td style="text-align: left; padding: 9px 8px 9px 40px;"> Poster session </td>
+        </tr>
+        <tr>
+            <td style="text-align: left; padding: 9px 4px"> &nbsp;&nbsp;18:30 </td>
+            <td style="text-align: left; padding: 9px 8px 9px 40px;"> Closing </td>
         </tr>
     </tbody>
 </table>
@@ -164,12 +178,49 @@ on the workshop date: <span class="hl">8th December 2026</span>.
 </table>
 <div style="height: 0.5em;"></div>
 
-### Panel Discussion
+### Invited Talks
+{: .invited-talks-heading}
+<table class="invited-talks-table" style="border-collapse: collapse; width: 100%;">
+    <tbody>
+        <tr>
+            <td class="invited-talks-description" style="text-align: left; padding: 20px 8px;">
+               <img class="invited-talks-float-photo" src="assets/img/speaker-tom-rainforth-square.jpg" height="170" width="170">
+               <div class="invited-talks-meta">
+                 <span class="sl">Target Actions, Not Uncertainty: a New Framework for Bayesian Experimental Design</span><br>
+                 by Prof. <a href="https://www.stats.ox.ac.uk/people/tom-rainforth">Tom Rainforth</a>
+               </div>
+               <div class="invited-talks-abstract"><span class="sl">Abstract:</span> Bayesian Experimental Design (BED) has traditionally targeted designs which maximise reductions in uncertainty.  However, the resulting expected uncertainty reduction or expected information gain frameworks are inherently doubly-intractable, while constructing uncertainties that are tailored to downstream tasks of interest can be challenging.  In this talk I will show how returning to first-principles decision theory reveals an alternative foundational formulation BED: minimising the expected future loss incurred by a downstream decision maker that uses the data we gather.  I will then explain how this new framework opens up plethora of ways to improve and extend BED.  In particular, by jointly learning both a design policy and a downstream action policy we arrive at a singly-intractable, practical, and easily customisable framework for BED that targets the exact underlying expected future loss.  It also provides the key for constructing robust experimental design strategies that actually work and come with the first meaningful guarantees on their performance, and for gathering data that is suitable for external decision makers who follow their own decision rules instead of our own. 
+            </div>
+            </td>
+        </tr>
+        <tr>
+            <td class="invited-talks-description" style="text-align: left; padding: 20px 8px;">
+               <img class="invited-talks-float-photo" src="assets/img/speaker-dagmar-kainmüller-square.png" height="170" width="170">
+               <div class="invited-talks-meta">
+                 <span class="sl">The Aquatic Life Foundation Project</span><br>
+                 by Prof. <a href="https://falling-walls.com/de/foundation/people/dagmar-kainmueller">Dagmar Kainmüller</a>
+               </div>
+               <div class="invited-talks-abstract"><span class="sl">Abstract:</span> We’ve collected 7 billion diverse in-situ images of plankton in a massive community effort, and are now developing a large-scale domain-specific vision model to streamline the global mapping and tight monitoring of plankton biodiversity, ecosystem health, and carbon flux in the face of climate change. Data harmonisation has been a bottleneck, and so is domain-specific model development. I’ll show where we stand, and brainstorm how to optimize our human-AI collaborative development loop. 
+            </div>
+            </td>
+        </tr>
+    </tbody>
+</table>
 
-The panel discussion will bring together all speakers to address the questions WQ1-WQ3, 
- and the questions from the audience. 
-The questions from the audience will be collected from attendees via an online form, 
-providing the opportunity for participants to engage in the workshop.
+<div style="height: 1.5em;"></div>
+
+
+<div class="panel-discussion-section">
+  <img class="invited-talks-float-photo panel-discussion-photo" src="assets/img/speaker-yee-why-teh-square.png" height="170" width="170">
+  <h3 class="panel-discussion-title">Panel Discussion</h3>
+  <div class="invited-talks-meta">
+    <span class="sl">Moderator:</span> Prof. <a href="https://www.stats.ox.ac.uk/~teh">Yee Whye Teh</a>
+  </div>
+  <div class="invited-talks-abstract">
+    The panel discussion will bring together all speakers to address the questions WQ1-WQ3, and the questions from the audience.
+    The questions from the audience will be collected from attendees via an online form, providing the opportunity for participants to engage in the workshop.
+  </div>
+</div>
 
 <div style="height: 0.5em;"></div>
 

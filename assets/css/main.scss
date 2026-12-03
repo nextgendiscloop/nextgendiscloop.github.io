@@ -129,3 +129,67 @@ h2, h3, h4,
 h2 strong, h3 strong, h4 strong {
   font-weight: 500;
 }
+
+
+.invited-talks-table th,
+.invited-talks-table td {
+  border: 0;
+}
+
+.invited-talks-table td.invited-talks-description {
+  line-height: 1.5;
+}
+
+
+
+.invited-talks-heading {
+  margin-bottom: 0.5em;
+}
+
+
+.invited-talks-meta {
+  text-align: right;
+}
+
+.invited-talks-abstract {
+  margin-top: 0.50em;
+  text-align: justify;
+}
+
+
+.invited-talks-float-photo {
+  float: right;
+  display: block;
+  width: 170px;
+  height: auto;
+  margin: 0 0 0 1em;
+}
+
+
+.panel-discussion-section {
+  display: flow-root;
+}
+
+.panel-discussion-title {
+  margin: 0 0 0.5em;
+}
+
+
+.panel-discussion-photo {
+  margin-top: 0;
+  margin-right: 8px;
+}
+
+
+.program-schedule-table th,
+.program-schedule-table td {
+  line-height: 1.5;
+}
+
+.schedule-talk-grid {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  column-gap: 0.25em;
+  align-items: baseline;
+}
+
