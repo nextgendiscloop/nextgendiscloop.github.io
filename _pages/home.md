@@ -326,7 +326,7 @@ All deadlines are subject to anywhere on earth time zone.
 1. Please prepare and submit a camera-ready version of your paper with the authors’ names and details included by <span class="hl">1st December</span> 2026 (anywhere on earth), using the LaTex option <span class="hl">\usepackage[dblblindworkshop, final]{ngdl_2026}</span>. The accepted papers and abstracts are to be listed on this webpage after this due date. 
 2. You may also address the reviewers’ comments and make further updates to the paper until <span class="hl">6th December</span> 2026 (anywhere on earth). The accepted papers will be showcased through the links to be available on this webpage after this due date, unless the authors notify us otherwise.
 3. Please also make sure <span class="hl"> at least one of the authors register for the ELLIS UnConference</span>. Registration remains open and should be completed in advance on the <a href="https://ellisunconference2026.dakini-pco.com">website</a> below in order to attend the ELLIS UnConference and present your accepted submission at the workshop.
-4. Posters should be prepared and printed out with the authors' own responsibility. The poster session starts at 16:30 on the workshop date, 30min after our panel discussion. Prepare the poster with its size <span class="hl">A1, portrait (59.4 × 84.1 cm)</span>.   
+4. Posters should be prepared and printed out with the authors' own responsibility. The poster session starts at 16:30 on the same room, Room 341. Please prepare the poster with its size <span class="hl">A1, portrait (59.4 × 84.1 cm)</span>. Adhesive strips will be provided on site.   
 {: #important-notes-list}
 
 #### Accepted Papers and Abstracts
@@ -369,18 +369,19 @@ All deadlines are subject to anywhere on earth time zone.
 
 <span class="sl">Venue:</span> Palais des Congrès de Paris, Paris, France, in conjunction with <a href="https://ellis.eu/events/ellis-unconference-2026">ELLIS UnConference 2026</a>.
 <br>
-<span class="sl">Address:</span> 2 Place de la Porte Maillot, 75017 Paris.
+<span class="sl">Address:</span> 2 Place de la Porte Maillot, 75017 Paris. The conference takes place on <span class="hl">Level 3</span>.
 <br>
 <span class="sl">Registration:</span> Click <a href="https://ellisunconference2026.dakini-pco.com">ELLIS UnConference 2026 Registration</a> and follow the instructions.
-<span class="sl">Badges:</span>
-ELLIS UnConference badges are handed out at the entrance from 08:00. 
 <br>
-<span class="sl">Arrival:</span> To avoid long queues, please arrive between 08:00 and 08:30 rather than right before the opening remarks at 08:30.
+<span class="sl">Badges:</span>
+ELLIS UnConference badges are handed out at the entrance (Level 0, Paris side), open 07:30–18:30.
+<br>
+<span class="sl">Arrival:</span> To avoid long queues, please arrive btw 07:30 and 08:30 rather than right before the opening remarks at 08:30.
 
 ### Contact
 
 For any questions, please reach out to: <a id="contact" href="mailto:nextgendiscloop@gmail.com">nextgendiscloop@gmail.com</a>; <br>
-for more details of the event, please check <a href="https://ellis.eu/events/ellis-unconference-2026">ELLIS UnConference 2026</a>. 
+for more information, please check <a href="https://ellis-unconference.github.io/#tips">ELLIS UnConference 2026</a>. 
 
 
 <div style="height: 0.5em;"></div>
