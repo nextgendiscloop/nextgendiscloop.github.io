@@ -11,7 +11,7 @@ social: true
 
 
 <!-- <td style="text-align:center"><img src="assets/img/workshop-votes.png" height="170"></td> <br />
-<td style="text-align:justify"><a href="https://bit.ly/bugs-orals">Vote Best Oral</a> | <a href="https://bit.ly/bugs-posters">Vote Best Poster</a></td> <br /> -->
+<td style="text-align:justify"><a href="https://bit.ly/bugs-orals" target="_blank" rel="noopener noreferrer">Vote Best Oral</a> | <a href="https://bit.ly/bugs-posters" target="_blank" rel="noopener noreferrer">Vote Best Poster</a></td> <br /> -->
 
 <p style="margin-top:-30px;font-size:large">ELLIS UnConference 2026 Workshop on December 8, at 14:00~16:00 in Paris</p>
 
@@ -73,14 +73,14 @@ on the workshop date: <span class="hl">8th December 2026</span>.
         <tr>
             <td style="text-align: left; padding: 9px 4px"> &nbsp;&nbsp;14:00~14:20 </td>
             <td style="text-align: left; padding: 9px 8px 9px 40px;">Invited talk 1: 
-            <a href="https://amlab.science.uva.nl/people/MaxWelling">Max Welling</a> </td>
+            <a href="https://amlab.science.uva.nl/people/MaxWelling" target="_blank" rel="noopener noreferrer">Max Welling</a> </td>
         </tr>
         <tr>
             <td style="text-align: left; padding: 9px 4px"> &nbsp;&nbsp;14:20~14:40 </td>
             <td style="text-align: left; padding: 9px 8px 9px 40px;">
                 <div class="schedule-talk-grid">
                     <span>Invited talk 2:</span>
-                    <span><a href="https://www.stats.ox.ac.uk/people/tom-rainforth">Tom Rainforth</a>, Target Actions, Not Uncertainty:<br>a New Framework for Bayesian Experimental Design</span>
+                    <span><a href="https://www.stats.ox.ac.uk/people/tom-rainforth" target="_blank" rel="noopener noreferrer">Tom Rainforth</a>, Target Actions, Not Uncertainty:<br>a New Framework for Bayesian Experimental Design</span>
                 </div>
             </td>
         </tr>
@@ -91,17 +91,17 @@ on the workshop date: <span class="hl">8th December 2026</span>.
         <tr>
             <td style="text-align: left; padding: 9px 4px"> &nbsp;&nbsp;14:55~15:15 </td>
             <td style="text-align: left; padding: 9px 8px 9px 40px;">Invited talk 3: 
-            <a href="https://experts.exeter.ac.uk/41016-andrew-howes">Andrew Howes</a> </td>
+            <a href="https://experts.exeter.ac.uk/41016-andrew-howes" target="_blank" rel="noopener noreferrer">Andrew Howes</a> </td>
         </tr>
         <tr>
             <td style="text-align: left; padding: 9px 4px"> &nbsp;&nbsp;15:15~15:35 </td>
             <td style="text-align: left; padding: 9px 8px 9px 40px;">Invited talk 4: 
-            <a href="https://falling-walls.com/de/foundation/people/dagmar-kainmueller">Dagmar Kainmüller</a>, 
+            <a href="https://falling-walls.com/de/foundation/people/dagmar-kainmueller" target="_blank" rel="noopener noreferrer">Dagmar Kainmüller</a>, 
             The Aquatic Life Foundation Project</td>
         </tr>
         <tr>
             <td style="text-align: left; padding: 9px 4px"> &nbsp;&nbsp;15:35~16:00 </td>
-            <td style="text-align: left; padding: 9px 8px 9px 40px;"> Panel discussion with all invited speakers (moderator: <a href="https://www.stats.ox.ac.uk/~teh">Yee Whye Teh</a>)</td>
+            <td style="text-align: left; padding: 9px 8px 9px 40px;"> Panel discussion with all invited speakers (moderator: <a href="https://www.stats.ox.ac.uk/~teh" target="_blank" rel="noopener noreferrer">Yee Whye Teh</a>)</td>
         </tr>
         <tr>
             <td style="text-align: left; padding: 9px 4px"> &nbsp;&nbsp;16:00~16:30 </td>
@@ -127,49 +127,49 @@ on the workshop date: <span class="hl">8th December 2026</span>.
   <tr>
     <td style="text-align:center; vertical-align: top">
         <img src="assets/img/speaker-max-welling-square.jpg" height="170" width="170">
-        <br> <br> <a href="https://amlab.science.uva.nl/people/MaxWelling">Max Welling</a>
+        <br> <br> <a href="https://amlab.science.uva.nl/people/MaxWelling" target="_blank" rel="noopener noreferrer">Max Welling</a>
         <br> Professor <br> University of Amsterdam 
         <br> CuspAI (CTO & Co-founder) <div style="height: 0.5em;"></div>
-        <a href="https://scholar.google.com/citations?user=8200InoAAAAJ&hl=fr&oi=sra">
+        <a href="https://scholar.google.com/citations?user=8200InoAAAAJ&hl=fr&oi=sra" target="_blank" rel="noopener noreferrer">
             <img src="assets/img/google-scholar.jpg" alt="" style="width: 30px; height: auto;">
         </a>
-        <a href="https://www.linkedin.com/in/max-welling-4a783910/">
+        <a href="https://www.linkedin.com/in/max-welling-4a783910/" target="_blank" rel="noopener noreferrer">
             <img src="assets/img/LinkedIn.jpg" alt="" style="width: 30px; height: auto;">
         </a>
     </td>
     <td style="text-align:center; vertical-align: top">
         <img src="assets/img/speaker-tom-rainforth-square.jpg" height="170" width="170">
-        <br> <br> <a href="https://www.stats.ox.ac.uk/people/tom-rainforth">Tom Rainforth</a>
+        <br> <br> <a href="https://www.stats.ox.ac.uk/people/tom-rainforth" target="_blank" rel="noopener noreferrer">Tom Rainforth</a>
         <div style="height: 0.5em;"></div> Professor <br> University of Oxford 
         <div style="height: 0.5em;"></div><div style="height: 0.5em;"></div>
-        <a href="https://scholar.google.com/citations?user=ieLRNKMAAAAJ&hl=en">
+        <a href="https://scholar.google.com/citations?user=ieLRNKMAAAAJ&hl=en" target="_blank" rel="noopener noreferrer">
             <img src="assets/img/google-scholar.jpg" alt="" style="width: 30px; height: auto;">
         </a>
-        <a href="https://www.linkedin.com/in/tom-rainforth-2b6730133/">
+        <a href="https://www.linkedin.com/in/tom-rainforth-2b6730133/" target="_blank" rel="noopener noreferrer">
             <img src="assets/img/LinkedIn.jpg" alt="" style="width: 30px; height: auto;">
         </a>
     </td>
     <td style="text-align:center; vertical-align: top">
         <img src="assets/img/speaker-andrew-howes.jpeg" height="170" width="170">
-        <br> <br> <a href="https://experts.exeter.ac.uk/41016-andrew-howes">Andrew Howes</a> 
+        <br> <br> <a href="https://experts.exeter.ac.uk/41016-andrew-howes" target="_blank" rel="noopener noreferrer">Andrew Howes</a> 
         <div style="height: 0.5em;"></div> Professor <br> University of Exeter 
         <div style="height: 0.5em;"></div><div style="height: 0.5em;"></div>
-        <a href="https://scholar.google.com/citations?user=iswtssoAAAAJ&hl=fr&oi=ao">
+        <a href="https://scholar.google.com/citations?user=iswtssoAAAAJ&hl=fr&oi=ao" target="_blank" rel="noopener noreferrer">
             <img src="assets/img/google-scholar.jpg" alt="" style="width: 30px; height: auto;">
         </a>
-        <a href="https://www.linkedin.com/in/andrew-howes-96b696a/">
+        <a href="https://www.linkedin.com/in/andrew-howes-96b696a/" target="_blank" rel="noopener noreferrer">
             <img src="assets/img/LinkedIn.jpg" alt="" style="width: 30px; height: auto;">
         </a>
     </td>
     <td style="text-align:center; vertical-align: top">
         <img src="assets/img/speaker-dagmar-kainmüller-square.png" height="170" width="170">
-        <br> <br> <a href="https://falling-walls.com/de/foundation/people/dagmar-kainmueller">Dagmar Kainmueller</a> 
+        <br> <br> <a href="https://falling-walls.com/de/foundation/people/dagmar-kainmueller" target="_blank" rel="noopener noreferrer">Dagmar Kainmueller</a> 
         <div style="height: 0.5em;"></div> Professor <br> Max Delbrück Center 
         <div style="height: 0.5em;"></div><div style="height: 0.5em;"></div>
-        <a href="https://scholar.google.com/citations?user=mg0LpUwAAAAJ&hl=en">
+        <a href="https://scholar.google.com/citations?user=mg0LpUwAAAAJ&hl=en" target="_blank" rel="noopener noreferrer">
             <img src="assets/img/google-scholar.jpg" alt="" style="width: 30px; height: auto;">
         </a>
-        <a href="https://www.linkedin.com/in/dagmar-kainmueller-5272202b7/">
+        <a href="https://www.linkedin.com/in/dagmar-kainmueller-5272202b7/" target="_blank" rel="noopener noreferrer">
             <img src="assets/img/LinkedIn.jpg" alt="" style="width: 30px; height: auto;">
         </a>
     </td>
@@ -187,7 +187,7 @@ on the workshop date: <span class="hl">8th December 2026</span>.
                <img class="invited-talks-float-photo" src="assets/img/speaker-tom-rainforth-square.jpg" height="170" width="170">
                <div class="invited-talks-meta">
                  <span class="sl">Target Actions, Not Uncertainty: a New Framework for Bayesian Experimental Design</span><br>
-                 by Prof. <a href="https://www.stats.ox.ac.uk/people/tom-rainforth">Tom Rainforth</a>
+                 by Prof. <a href="https://www.stats.ox.ac.uk/people/tom-rainforth" target="_blank" rel="noopener noreferrer">Tom Rainforth</a>
                </div>
                <div class="invited-talks-abstract"><span class="sl">Abstract:</span> Bayesian Experimental Design (BED) has traditionally targeted designs which maximise reductions in uncertainty.  However, the resulting expected uncertainty reduction or expected information gain frameworks are inherently doubly-intractable, while constructing uncertainties that are tailored to downstream tasks of interest can be challenging.  In this talk I will show how returning to first-principles decision theory reveals an alternative foundational formulation BED: minimising the expected future loss incurred by a downstream decision maker that uses the data we gather.  I will then explain how this new framework opens up plethora of ways to improve and extend BED.  In particular, by jointly learning both a design policy and a downstream action policy we arrive at a singly-intractable, practical, and easily customisable framework for BED that targets the exact underlying expected future loss.  It also provides the key for constructing robust experimental design strategies that actually work and come with the first meaningful guarantees on their performance, and for gathering data that is suitable for external decision makers who follow their own decision rules instead of our own. 
             </div>
@@ -198,7 +198,7 @@ on the workshop date: <span class="hl">8th December 2026</span>.
                <img class="invited-talks-float-photo" src="assets/img/speaker-dagmar-kainmüller-square.png" height="170" width="170">
                <div class="invited-talks-meta">
                  <span class="sl">The Aquatic Life Foundation Project</span><br>
-                 by Prof. <a href="https://falling-walls.com/de/foundation/people/dagmar-kainmueller">Dagmar Kainmueller</a>
+                 by Prof. <a href="https://falling-walls.com/de/foundation/people/dagmar-kainmueller" target="_blank" rel="noopener noreferrer">Dagmar Kainmueller</a>
                </div>
                <div class="invited-talks-abstract"><span class="sl">Abstract:</span> We’ve collected 7 billion diverse in-situ images of plankton in a massive community effort, and are now developing a large-scale domain-specific vision model to streamline the global mapping and tight monitoring of plankton biodiversity, ecosystem health, and carbon flux in the face of climate change. Data harmonisation has been a bottleneck, and so is domain-specific model development. I’ll show where we stand, and brainstorm how to optimize our human-AI collaborative development loop. 
             </div>
@@ -214,7 +214,7 @@ on the workshop date: <span class="hl">8th December 2026</span>.
   <img class="invited-talks-float-photo panel-discussion-photo" src="assets/img/speaker-yee-why-teh-square.png" height="170" width="170">
   <h3 class="panel-discussion-title">Panel Discussion</h3>
   <div class="invited-talks-meta">
-    <span class="sl">Moderator:</span> Prof. <a href="https://www.stats.ox.ac.uk/~teh">Yee Whye Teh</a>
+    <span class="sl">Moderator:</span> Prof. <a href="https://www.stats.ox.ac.uk/~teh" target="_blank" rel="noopener noreferrer">Yee Whye Teh</a>
   </div>
   <div class="invited-talks-abstract">
     The panel discussion will bring together all speakers to address the questions WQ1-WQ3, and the questions from the audience.
@@ -261,10 +261,10 @@ References and optional appendices are not limited, but papers will be judged by
 Please submit the anonymised draft via
 
 <ul style="list-style: none;">
-  <li><span class="sl">Submission website:</span> <a class="sl" href="https://openreview.net/group?id=ELLIS/2026/Workshop/NGDL&referrer=%5BHomepage%5D(%2F)#tab-your-consoles">ELLIS 2026 Workshop NGDL</a> (OpenReview).</li>
+  <li><span class="sl">Submission website:</span> <a class="sl" href="https://openreview.net/group?id=ELLIS/2026/Workshop/NGDL&referrer=%5BHomepage%5D(%2F)#tab-your-consoles" target="_blank" rel="noopener noreferrer">ELLIS 2026 Workshop NGDL</a> (OpenReview).</li>
 </ul>
 
-Please use <a class="sl" href="assets/template/Formatting_Instructions_For_NGDL_ELLIS_UnConference_2026.zip">our LaTeX template</a>, 
+Please use <a class="sl" href="assets/template/Formatting_Instructions_For_NGDL_ELLIS_UnConference_2026.zip" target="_blank" rel="noopener noreferrer">our LaTeX template</a>, 
 with the option
 <ul style="list-style: none;">
   <li><span class="hl">\usepackage[dblblindworkshop]{ngdl_2026}</span> for submission and</li>
@@ -325,7 +325,7 @@ All deadlines are subject to anywhere on earth time zone.
 
 1. Please prepare and submit a camera-ready version of your paper with the authors’ names and details included by <span class="hl">1st December</span> 2026 (anywhere on earth), using the LaTex option <span class="hl">\usepackage[dblblindworkshop, final]{ngdl_2026}</span>. The accepted papers and abstracts are to be listed on this webpage after this due date. 
 2. You may also address the reviewers’ comments and make further updates to the paper until <span class="hl">6th December</span> 2026 (anywhere on earth). The accepted papers will be showcased through the links to be available on this webpage after this due date, unless the authors notify us otherwise.
-3. Please also make sure <span class="hl"> at least one of the authors register for the ELLIS UnConference</span>. Registration remains open and should be completed in advance on the <a href="https://ellisunconference2026.dakini-pco.com">website</a> below in order to attend the ELLIS UnConference and present your accepted submission at the workshop.
+3. Please also make sure <span class="hl"> at least one of the authors register for the ELLIS UnConference</span>. Registration remains open and should be completed in advance on the <a href="https://ellisunconference2026.dakini-pco.com" target="_blank" rel="noopener noreferrer">website</a> below in order to attend the ELLIS UnConference and present your accepted submission at the workshop.
 4. Posters should be prepared and printed out with the authors' own responsibility. The poster session starts at 16:30 on the same room, Room 341. Please prepare the poster with its size <span class="hl">A1, portrait (59.4 × 84.1 cm)</span>. Adhesive strips will be provided on site.   
 {: #important-notes-list}
 
@@ -367,11 +367,11 @@ All deadlines are subject to anywhere on earth time zone.
 ### Information on ELLIS UnConference
 {: #info}
 
-<span class="sl">Venue:</span> Palais des Congrès de Paris, Paris, France, in conjunction with <a href="https://ellis.eu/events/ellis-unconference-2026">ELLIS UnConference 2026</a>.
+<span class="sl">Venue:</span> Palais des Congrès de Paris, Paris, France, in conjunction with <a href="https://ellis.eu/events/ellis-unconference-2026" target="_blank" rel="noopener noreferrer">ELLIS UnConference 2026</a>.
 <br>
 <span class="sl">Address:</span> 2 Place de la Porte Maillot, 75017 Paris. The conference takes place on <span class="hl">Level 3</span>.
 <br>
-<span class="sl">Registration:</span> Click <a href="https://ellisunconference2026.dakini-pco.com">ELLIS UnConference 2026 Registration</a> and follow the instructions.
+<span class="sl">Registration:</span> Click <a href="https://ellisunconference2026.dakini-pco.com" target="_blank" rel="noopener noreferrer">ELLIS UnConference 2026 Registration</a> and follow the instructions.
 <br>
 <span class="sl">Badges:</span>
 ELLIS UnConference badges are handed out at the entrance (Level 0, Paris side), open 07:30–18:30.
@@ -380,8 +380,8 @@ ELLIS UnConference badges are handed out at the entrance (Level 0, Paris side), 
 
 ### Contact
 
-For any questions, please reach out to: <a id="contact" href="mailto:nextgendiscloop@gmail.com">nextgendiscloop@gmail.com</a>; <br>
-for more information, please check <a href="https://ellis-unconference.github.io/#tips">ELLIS UnConference 2026</a>. 
+For any questions, please reach out to: <a id="contact" href="mailto:nextgendiscloop@gmail.com" target="_blank" rel="noopener noreferrer">nextgendiscloop@gmail.com</a>; <br>
+for more information, please check <a href="https://ellis-unconference.github.io/#tips" target="_blank" rel="noopener noreferrer">ELLIS UnConference 2026</a>. 
 
 
 <div style="height: 0.5em;"></div>
@@ -395,17 +395,17 @@ for more information, please check <a href="https://ellis-unconference.github.io
   <tr>
     <td style="text-align:center; vertical-align: top">
         <img src="assets/img/org-samuel-kaski.jpg" height="150" width="150">
-        <br> <br> <a href="https://kaski-lab.com">Samuel Kaski</a> <br> Professor 
+        <br> <br> <a href="https://kaski-lab.com" target="_blank" rel="noopener noreferrer">Samuel Kaski</a> <br> Professor 
         <br> University of Manchester <br> Aalto University <br> ELLIS Institute Finland <br> ELLIS Unit Manchester
     </td>
     <td style="text-align:center; vertical-align: top">
         <img src="assets/img/org-chris-holmes.webp" height="150" width="150">
-        <br> <br> <a href="https://www.stats.ox.ac.uk/people/chris-holmes">Chris Holmes</a> 
+        <br> <br> <a href="https://www.stats.ox.ac.uk/people/chris-holmes" target="_blank" rel="noopener noreferrer">Chris Holmes</a> 
         <br> Professor <br> University of Oxford <br> ELLIS Unit Oxford
     </td>
     <td style="text-align:center; vertical-align: top">
         <img src="assets/img/speaker-yee-why-teh-square.png" height="150" width="150">
-        <br> <br> <a href="https://www.stats.ox.ac.uk/~teh">Yee Whye Teh</a> 
+        <br> <br> <a href="https://www.stats.ox.ac.uk/~teh" target="_blank" rel="noopener noreferrer">Yee Whye Teh</a> 
         <br> Professor <br> University of Oxford <br> Deepmind <br> ELLIS Unit Oxford
     </td>
   </tr>
@@ -417,17 +417,17 @@ for more information, please check <a href="https://ellis-unconference.github.io
   <tr>
     <td style="text-align:center; vertical-align: top">
         <img src="assets/img/org-haripriya-harikumar-square.jpg" height="150" width="150">
-        <br> <br> <a href="https://haripriyaaharikumar.github.io">Haripriya Harikumar</a> 
+        <br> <br> <a href="https://haripriyaaharikumar.github.io" target="_blank" rel="noopener noreferrer">Haripriya Harikumar</a> 
         <br> Research Fellow <br> University of Manchester 
     </td>
     <td style="text-align:center; vertical-align: top">
         <img src="assets/img/org-dmitry-kangin-square.jpg" height="150" width="150">
-        <br> <br> <a href="https://www.genai.ac.uk/post-docs/dmitry-kangin">Dmitry Kangin</a> 
+        <br> <br> <a href="https://www.genai.ac.uk/post-docs/dmitry-kangin" target="_blank" rel="noopener noreferrer">Dmitry Kangin</a> 
         <br> Research Fellow <br> University of Manchester
     </td>
     <td style="text-align:center; vertical-align: top">
         <img src="assets/img/org-jaeyoung-lee-square.jpg" height="150"  width="150">
-        <br> <br> <a href="https://jaeyounglee.netlify.app">Jaeyoung Lee</a> 
+        <br> <br> <a href="https://jaeyounglee.netlify.app" target="_blank" rel="noopener noreferrer">Jaeyoung Lee</a> 
         <br> Research Fellow <br> University of Manchester
     </td>
   </tr>
@@ -445,17 +445,17 @@ for more information, please check <a href="https://ellis-unconference.github.io
   <tr>
     <td style="text-align:center; vertical-align: top; border: none">
         <img src="assets/img/speaker-ola-engkvist.jpg" height="150" width="150">
-        <br> <br> <a href="https://www.linkedin.com/in/ola-engkvist-8a23947">Ola Engqvist</a> 
+        <br> <br> <a href="https://www.linkedin.com/in/ola-engkvist-8a23947" target="_blank" rel="noopener noreferrer">Ola Engqvist</a> 
         <br> Head Molecular AI <br> AstraZeneca <br> Chalmers Univ. of Tech.
     </td>
     <td style="text-align:center; vertical-align: top; border: none">
         <img src="assets/img/org-magnus-rattray-square.jpg" height="150" width="150">
-        <br> <br> <a href="https://www.cruk.manchester.ac.uk/team-member/magnus-rattray">Magnus Rattray</a> 
+        <br> <br> <a href="https://www.cruk.manchester.ac.uk/team-member/magnus-rattray" target="_blank" rel="noopener noreferrer">Magnus Rattray</a> 
         <br> Professor <br> University of Manchester
     </td>
     <td style="text-align:center; vertical-align: top; border: none">
         <img src="assets/img/org-riccardo-de-santi.jpg" height="150" width="150">
-        <br> <br> <a href="https://www.riccardodesanti.com">Riccardo De Santi</a> 
+        <br> <br> <a href="https://www.riccardodesanti.com" target="_blank" rel="noopener noreferrer">Riccardo De Santi</a> 
         <br> PhD researcher <br> ETH Zurich 
     </td>
   </tr>
@@ -468,21 +468,21 @@ for more information, please check <a href="https://ellis-unconference.github.io
 
 <table style="width:100%; align: left; border: none; spacing: none">
   <tr style="border: none; spacing: none"> 
-    <td style="text-align:center; border: none; spacing: none"><a href="https://www.manchester.ac.uk"><img src="assets/img/inst-umanchester.jpg" height="100"></a></td>
-    <td style="text-align:center; border: none; spacing: none"><a href="https://www.ox.ac.uk"><img src="assets/img/inst-oxford.png" height="100"></a></td>
-    <td style="text-align:center; border: none; spacing: none"><a href="https://www.aalto.fi/en/department-of-computer-science"><img src="assets/img/inst-aalto-univ.jpg" height="100"></a></td>
-    <td style="text-align:center; border: none; spacing: none"><a href="https://deepmind.google"><img src="assets/img/inst-deepmind.jpg" height="100"></a></td>
+    <td style="text-align:center; border: none; spacing: none"><a href="https://www.manchester.ac.uk" target="_blank" rel="noopener noreferrer"><img src="assets/img/inst-umanchester.jpg" height="100"></a></td>
+    <td style="text-align:center; border: none; spacing: none"><a href="https://www.ox.ac.uk" target="_blank" rel="noopener noreferrer"><img src="assets/img/inst-oxford.png" height="100"></a></td>
+    <td style="text-align:center; border: none; spacing: none"><a href="https://www.aalto.fi/en/department-of-computer-science" target="_blank" rel="noopener noreferrer"><img src="assets/img/inst-aalto-univ.jpg" height="100"></a></td>
+    <td style="text-align:center; border: none; spacing: none"><a href="https://deepmind.google" target="_blank" rel="noopener noreferrer"><img src="assets/img/inst-deepmind.jpg" height="100"></a></td>
   </tr>
 </table>
 
 
 <table>
   <tr style="border: none; spacing: none"> 
-    <td style="text-align:center; border: none; spacing: none"><a href="https://www.ellisinstitute.fi"><img src="assets/img/inst-ellis-fin.png" height="100"></a></td>
-    <td style="text-align:center; border: none; spacing: none"><a href="https://www.ai-fun.manchester.ac.uk"><img src="assets/img/inst-AI-fun.png" height="100"></a></td>
-    <td style="text-align:center; border: none; spacing: none"><a href="https://www.chalmers.se/en"><img src="assets/img/inst-chalmers.jpg" height="100"></a></td>    
-    <td style="text-align:center; border: none; spacing: none"><a href="https://www.astrazeneca.com"><img src="assets/img/inst-astrazeneca.jpg" height="100"></a></td>
-    <td style="text-align:center; border: none; spacing: none"><a href="https://ethz.ch/en.html"><img src="assets/img/inst-eth-zurich.jpg" height="100"></a></td>
+    <td style="text-align:center; border: none; spacing: none"><a href="https://www.ellisinstitute.fi" target="_blank" rel="noopener noreferrer"><img src="assets/img/inst-ellis-fin.png" height="100"></a></td>
+    <td style="text-align:center; border: none; spacing: none"><a href="https://www.ai-fun.manchester.ac.uk" target="_blank" rel="noopener noreferrer"><img src="assets/img/inst-AI-fun.png" height="100"></a></td>
+    <td style="text-align:center; border: none; spacing: none"><a href="https://www.chalmers.se/en" target="_blank" rel="noopener noreferrer"><img src="assets/img/inst-chalmers.jpg" height="100"></a></td>    
+    <td style="text-align:center; border: none; spacing: none"><a href="https://www.astrazeneca.com" target="_blank" rel="noopener noreferrer"><img src="assets/img/inst-astrazeneca.jpg" height="100"></a></td>
+    <td style="text-align:center; border: none; spacing: none"><a href="https://ethz.ch/en.html" target="_blank" rel="noopener noreferrer"><img src="assets/img/inst-eth-zurich.jpg" height="100"></a></td>
   </tr>
 </table>
 
@@ -502,9 +502,9 @@ and _EU (ERC ODD-ML 101201120)_ *.
 
 <table id="sponsors">
   <tr style="border: none; spacing: none"> 
-    <td style="text-align:center; border: none; spacing: none"><a href="https://www.ai-fun.manchester.ac.uk"><img src="assets/img/inst-AI-fun.png" height="100"></a></td>
-    <td style="text-align:center; border: none; spacing: none"><a href="https://www.ukri.org"><img src="assets/img/inst-UKRI-square.png" height="100"></a></td>
-    <td style="text-align:center; border: none; spacing: none"><a href="https://erc.europa.eu"><img src="assets/img/inst-erc.png" height="100"></a></td>
+    <td style="text-align:center; border: none; spacing: none"><a href="https://www.ai-fun.manchester.ac.uk" target="_blank" rel="noopener noreferrer"><img src="assets/img/inst-AI-fun.png" height="100"></a></td>
+    <td style="text-align:center; border: none; spacing: none"><a href="https://www.ukri.org" target="_blank" rel="noopener noreferrer"><img src="assets/img/inst-UKRI-square.png" height="100"></a></td>
+    <td style="text-align:center; border: none; spacing: none"><a href="https://erc.europa.eu" target="_blank" rel="noopener noreferrer"><img src="assets/img/inst-erc.png" height="100"></a></td>
   </tr>
 </table>
 
@@ -519,16 +519,16 @@ Neither the European Union nor the granting authority can be held responsible fo
 We sincerely appreciate the reviewers listed below for reviewing, evaluating, and commenting on the submissions. 
 
 <div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); column-gap: 1em; row-gap: 0.5em; text-align: left;">
-  <a style="padding-left: 2em;" href="https://openreview.net/profile?id=~Arpita_Soni1">Arpita Soni</a>
-  <a href="https://openreview.net/profile?id=~Chirag_Arora1">Chirag Arora</a>
-  <a href="https://openreview.net/profile?id=~Dylan_R_Ashley1">Dylan R. Ashley</a>
-  <a href="https://openreview.net/profile?id=~Ioar_Casado_Telletxea1">Ioar Casado Telletxea</a>
-  <a style="padding-left: 2em;" href="https://openreview.net/profile?id=~Rishi_Agarwal1">Rishi Agarwal</a>
-  <a href="https://openreview.net/profile?id=~Roussel_Desmond_Nzoyem1">Roussel Desmond Nzoyem</a>
-  <a href="https://openreview.net/profile?id=~Sarath_Sivaprasad2">Sarath Sivaprasad</a>
-  <a href="https://openreview.net/profile?id=~Xingyuan_Zhang1">Xingyuan Zhang</a>
-  <a style="padding-left: 2em;" href="https://openreview.net/profile?id=~Xinyu_Zhang41">Xinyu Zhang</a>
-  <a href="https://openreview.net/profile?id=~Yasir_Zubayr_Barlas1">Yasir Zubayr Barlas</a>
+  <a style="padding-left: 2em;" href="https://openreview.net/profile?id=~Arpita_Soni1" target="_blank" rel="noopener noreferrer">Arpita Soni</a>
+  <a href="https://openreview.net/profile?id=~Chirag_Arora1" target="_blank" rel="noopener noreferrer">Chirag Arora</a>
+  <a href="https://openreview.net/profile?id=~Dylan_R_Ashley1" target="_blank" rel="noopener noreferrer">Dylan R. Ashley</a>
+  <a href="https://openreview.net/profile?id=~Ioar_Casado_Telletxea1" target="_blank" rel="noopener noreferrer">Ioar Casado Telletxea</a>
+  <a style="padding-left: 2em;" href="https://openreview.net/profile?id=~Rishi_Agarwal1" target="_blank" rel="noopener noreferrer">Rishi Agarwal</a>
+  <a href="https://openreview.net/profile?id=~Roussel_Desmond_Nzoyem1" target="_blank" rel="noopener noreferrer">Roussel Desmond Nzoyem</a>
+  <a href="https://openreview.net/profile?id=~Sarath_Sivaprasad2" target="_blank" rel="noopener noreferrer">Sarath Sivaprasad</a>
+  <a href="https://openreview.net/profile?id=~Xingyuan_Zhang1" target="_blank" rel="noopener noreferrer">Xingyuan Zhang</a>
+  <a style="padding-left: 2em;" href="https://openreview.net/profile?id=~Xinyu_Zhang41" target="_blank" rel="noopener noreferrer">Xinyu Zhang</a>
+  <a href="https://openreview.net/profile?id=~Yasir_Zubayr_Barlas1" target="_blank" rel="noopener noreferrer">Yasir Zubayr Barlas</a>
 </div>
 
 <div style="height: 1.0em;"></div>
