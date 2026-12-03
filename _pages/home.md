@@ -163,7 +163,7 @@ on the workshop date: <span class="hl">8th December 2026</span>.
     </td>
     <td style="text-align:center; vertical-align: top">
         <img src="assets/img/speaker-dagmar-kainmüller-square.png" height="170" width="170">
-        <br> <br> <a href="https://falling-walls.com/de/foundation/people/dagmar-kainmueller">Dagmar Kainmüller</a> 
+        <br> <br> <a href="https://falling-walls.com/de/foundation/people/dagmar-kainmueller">Dagmar Kainmueller</a> 
         <div style="height: 0.5em;"></div> Professor <br> Max Delbrück Center 
         <div style="height: 0.5em;"></div><div style="height: 0.5em;"></div>
         <a href="https://scholar.google.com/citations?user=mg0LpUwAAAAJ&hl=en">
@@ -198,7 +198,7 @@ on the workshop date: <span class="hl">8th December 2026</span>.
                <img class="invited-talks-float-photo" src="assets/img/speaker-dagmar-kainmüller-square.png" height="170" width="170">
                <div class="invited-talks-meta">
                  <span class="sl">The Aquatic Life Foundation Project</span><br>
-                 by Prof. <a href="https://falling-walls.com/de/foundation/people/dagmar-kainmueller">Dagmar Kainmüller</a>
+                 by Prof. <a href="https://falling-walls.com/de/foundation/people/dagmar-kainmueller">Dagmar Kainmueller</a>
                </div>
                <div class="invited-talks-abstract"><span class="sl">Abstract:</span> We’ve collected 7 billion diverse in-situ images of plankton in a massive community effort, and are now developing a large-scale domain-specific vision model to streamline the global mapping and tight monitoring of plankton biodiversity, ecosystem health, and carbon flux in the face of climate change. Data harmonisation has been a bottleneck, and so is domain-specific model development. I’ll show where we stand, and brainstorm how to optimize our human-AI collaborative development loop. 
             </div>
