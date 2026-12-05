@@ -7,9 +7,9 @@ body {
     font-weight: 100;
 }
 
-@include media-query($on-palm) {
+@include media-query($viewport-large) {
     body {
-        font-weight: 400;
+        font-weight: 300;
     }
 }
 
