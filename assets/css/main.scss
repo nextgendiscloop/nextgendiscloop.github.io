@@ -197,6 +197,10 @@ h2 strong, h3 strong, h4 strong {
   align-items: baseline;
 }
 
+.schedule-talk-grid > span:first-child {
+  white-space: nowrap;
+}
+
 #important-notes-list,
 #accepted-papers-list {
   line-height: 1.5;
