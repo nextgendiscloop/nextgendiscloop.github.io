@@ -191,14 +191,24 @@ h2 strong, h3 strong, h4 strong {
 }
 
 .schedule-talk-grid {
-  display: grid;
-  grid-template-columns: max-content 1fr;
-  column-gap: 0.25em;
+  display: flex;
   align-items: baseline;
+  column-gap: 0.25em;
 }
 
 .schedule-talk-grid > span:first-child {
+  flex: 0 0 auto;
   white-space: nowrap;
+}
+
+.schedule-talk-grid > span:last-child {
+  flex: 1 1 auto;
+  min-width: 0;
+  white-space: normal;
+}
+
+.schedule-talk-title {
+  font-size: 95%;
 }
 
 #important-notes-list,
@@ -222,4 +232,51 @@ h2 strong, h3 strong, h4 strong {
   height: 1em;
   vertical-align: -0.125em;
   fill: currentColor;
+}
+
+.lightning-talk-label {
+  color: #dc504d;
+}
+
+.schedule-talk-anchor,
+.schedule-talk-anchor:visited,
+.schedule-talk-anchor:active {
+  color: inherit;
+  text-decoration: none;
+}
+
+.schedule-talk-anchor:hover,
+.schedule-talk-anchor:focus {
+  color: $theme-color;
+  text-decoration: underline;
+}
+
+.schedule-talk-light {
+  font-weight: 300;
+}
+
+.invited-talk-title-link,
+.invited-talk-title-link:visited,
+.invited-talk-title-link:active {
+  color: inherit;
+  text-decoration: none;
+}
+
+.invited-talk-title-link:hover,
+.invited-talk-title-link:focus {
+  color: $theme-color;
+  text-decoration: underline;
+}
+
+.schedule-panel-link,
+.schedule-panel-link:visited,
+.schedule-panel-link:active {
+  color: $mid-gray;
+  text-decoration: none;
+}
+
+.schedule-panel-link:hover,
+.schedule-panel-link:focus {
+  color: $theme-color;
+  text-decoration: underline;
 }

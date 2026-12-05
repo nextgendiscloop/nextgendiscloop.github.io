@@ -78,31 +78,32 @@ on the workshop date: <span class="hl">8th December 2026</span>.
         <tr>
             <td style="text-align: left; padding: 9px 4px"> &nbsp;&nbsp;14:20~14:40 </td>
             <td style="text-align: left; padding: 9px 8px 9px 40px;">
-                <div class="schedule-talk-grid">
+                <div id="schedule-talk-tom" class="schedule-talk-grid">
                     <span>Invited talk 2:</span>
-                    <span><a href="https://www.stats.ox.ac.uk/people/tom-rainforth" target="_blank" rel="noopener noreferrer">Tom Rainforth</a>, Target Actions, Not Uncertainty:<br>a New Framework for Bayesian Experimental Design</span>
+                    <span><a href="https://www.stats.ox.ac.uk/people/tom-rainforth" target="_blank" rel="noopener noreferrer">Tom Rainforth</a>, <a class="schedule-talk-anchor" href="#invited-talk-tom-rainforth"><span class="sl schedule-talk-title schedule-talk-light">Target Actions, Not Uncertainty:<br>a New Framework for Bayesian Experimental Design</span></a></span>
                 </div>
             </td>
         </tr>
         <tr>
             <td style="text-align: left; padding: 9px 4px"> &nbsp;&nbsp;14:40~14:55 </td>
-            <td style="text-align: left; padding: 9px 8px 9px 40px;"> Lightning talks: the authors of the three selected contributions </td>
+            <td style="text-align: left; padding: 9px 8px 9px 40px;"> 
+            Lightning talks: the authors of the <a href="#papers">three selected contributions</a> </td>
         </tr>        
         <tr>
             <td style="text-align: left; padding: 9px 4px"> &nbsp;&nbsp;14:55~15:15 </td>
-            <td style="text-align: left; padding: 9px 8px 9px 40px;">Invited talk 3: 
+            <td style="text-align: left; padding: 9px 8px 9px 40px;"><div id="schedule-talk-andrew">Invited talk 3: 
             <a href="https://experts.exeter.ac.uk/41016-andrew-howes" target="_blank" rel="noopener noreferrer">Andrew Howes</a>,
-            Towards Discovery Loops for Cognitive Science </td>
+            <a class="schedule-talk-anchor" href="#invited-talk-andrew-howes"><span class="sl schedule-talk-light">Towards Discovery Loops for Cognitive Science</span></a></div></td>
         </tr>
         <tr>
             <td style="text-align: left; padding: 9px 4px"> &nbsp;&nbsp;15:15~15:35 </td>
-            <td style="text-align: left; padding: 9px 8px 9px 40px;">Invited talk 4: 
+            <td style="text-align: left; padding: 9px 8px 9px 40px;"><div id="schedule-talk-dagmar">Invited talk 4: 
             <a href="https://falling-walls.com/de/foundation/people/dagmar-kainmueller" target="_blank" rel="noopener noreferrer">Dagmar Kainmüller</a>, 
-            The Aquatic Life Foundation Project</td>
+            <a class="schedule-talk-anchor" href="#invited-talk-dagmar-kainmueller"><span class="sl schedule-talk-light">The Aquatic Life Foundation Project</span></a></div></td>
         </tr>
         <tr>
             <td style="text-align: left; padding: 9px 4px"> &nbsp;&nbsp;15:35~16:00 </td>
-            <td style="text-align: left; padding: 9px 8px 9px 40px;"> Panel discussion with all invited speakers (moderator: <a href="https://www.stats.ox.ac.uk/~teh" target="_blank" rel="noopener noreferrer">Yee Whye Teh</a>)</td>
+            <td style="text-align: left; padding: 9px 8px 9px 40px;"> <a class="schedule-panel-link" href="#panel-discussion">Panel discussion</a> with all invited speakers (moderator: <a href="#organizer-yee-whye-teh">Yee Whye Teh</a>)</td>
         </tr>
         <tr>
             <td style="text-align: left; padding: 9px 4px"> &nbsp;&nbsp;16:00~16:30 </td>
@@ -186,8 +187,8 @@ on the workshop date: <span class="hl">8th December 2026</span>.
         <tr>
             <td class="invited-talks-description" style="text-align: left; padding: 20px 8px;">
                <img class="invited-talks-float-photo" src="assets/img/speaker-tom-rainforth-square.jpg" height="170" width="170">
-               <div class="invited-talks-meta">
-                 <span class="sl">Target Actions, Not Uncertainty: a New Framework for Bayesian Experimental Design</span><br>
+               <div id="invited-talk-tom-rainforth" class="invited-talks-meta">
+                 <a class="invited-talk-title-link" href="#schedule-talk-tom"><span class="sl">Target Actions, Not Uncertainty: a New Framework for Bayesian Experimental Design</span></a><br>
                  by Prof. <a href="https://www.stats.ox.ac.uk/people/tom-rainforth" target="_blank" rel="noopener noreferrer">Tom Rainforth</a>
                </div>
                <div class="invited-talks-abstract"><span class="sl">Abstract:</span> Bayesian Experimental Design (BED) has traditionally targeted designs which maximise reductions in uncertainty.  However, the resulting expected uncertainty reduction or expected information gain frameworks are inherently doubly-intractable, while constructing uncertainties that are tailored to downstream tasks of interest can be challenging.  In this talk I will show how returning to first-principles decision theory reveals an alternative foundational formulation BED: minimising the expected future loss incurred by a downstream decision maker that uses the data we gather.  I will then explain how this new framework opens up plethora of ways to improve and extend BED.  In particular, by jointly learning both a design policy and a downstream action policy we arrive at a singly-intractable, practical, and easily customisable framework for BED that targets the exact underlying expected future loss.  It also provides the key for constructing robust experimental design strategies that actually work and come with the first meaningful guarantees on their performance, and for gathering data that is suitable for external decision makers who follow their own decision rules instead of our own. 
@@ -197,8 +198,8 @@ on the workshop date: <span class="hl">8th December 2026</span>.
         <tr>
             <td class="invited-talks-description" style="text-align: left; padding: 20px 8px;">
                <img class="invited-talks-float-photo" src="assets/img/speaker-andrew-howes.jpeg" height="170" width="170">
-               <div class="invited-talks-meta">
-                 <span class="sl">Towards Discovery Loops for Cognitive Science</span><br>
+               <div id="invited-talk-andrew-howes" class="invited-talks-meta">
+                 <a class="invited-talk-title-link" href="#schedule-talk-andrew"><span class="sl">Towards Discovery Loops for Cognitive Science</span></a><br>
                  by Prof. <a href="https://experts.exeter.ac.uk/41016-andrew-howes" target="_blank" rel="noopener noreferrer">Andrew Howes</a>
                </div>
                <div class="invited-talks-abstract"><span class="sl">Abstract:</span> Artificial intelligence offers an opportunity to transform the process of scientific knowledge generation. Cognitive science provides a particularly challenging domain in which to explore this opportunity. Human behaviour is the product of adaptive, goal-driven and resource-bounded cognitive mechanisms that cannot be directly observed, and multiple competing theories can often account for the same empirical observations creating a severe identifiability problem. In this talk, I will explore steps towards AI-driven discovery loops that integrate surrogate computational models, Bayesian inference, amortized optimal experimental design and empirical observation. At the heart of these loops is the interaction between spaces of forward models that simulate cognition and inverse models that infer probability distributions over those models. By maintaining uncertainty over competing explanations, an AI system can actively design experiments that discriminate between theories, update beliefs in response to new evidence, and progressively refine understanding of human cognition. Recent advances in computational rationality, reinforcement learning and neural surrogate modelling provide foundations for this approach. However, substantial challenges remain, including the computational complexity of simulating cognition, identifiability, automatic generation of plausible model structures, and the determination of scientific objectives. I will discuss the cost and benefits of future discovery loops that incorporate computational models of the scientists themselves; models potentially discovered through discovery loops for cognitive science. This approach promises stronger alignment with human scientific objectives and better explainability but may risk unnecessarily limiting scientific progress to what humans can imagine and understand (the bitter lesson). 
@@ -208,8 +209,8 @@ on the workshop date: <span class="hl">8th December 2026</span>.
         <tr>
             <td class="invited-talks-description" style="text-align: left; padding: 20px 8px;">
                <img class="invited-talks-float-photo" src="assets/img/speaker-dagmar-kainmüller-square.png" height="170" width="170">
-               <div class="invited-talks-meta">
-                 <span class="sl">The Aquatic Life Foundation Project</span><br>
+               <div id="invited-talk-dagmar-kainmueller" class="invited-talks-meta">
+                 <a class="invited-talk-title-link" href="#schedule-talk-dagmar"><span class="sl">The Aquatic Life Foundation Project</span></a><br>
                  by Prof. <a href="https://falling-walls.com/de/foundation/people/dagmar-kainmueller" target="_blank" rel="noopener noreferrer">Dagmar Kainmueller</a>
                </div>
                <div class="invited-talks-abstract"><span class="sl">Abstract:</span> We’ve collected 7 billion diverse in-situ images of plankton in a massive community effort, and are now developing a large-scale domain-specific vision model to streamline the global mapping and tight monitoring of plankton biodiversity, ecosystem health, and carbon flux in the face of climate change. Data harmonisation has been a bottleneck, and so is domain-specific model development. I’ll show where we stand, and brainstorm how to optimize our human-AI collaborative development loop. 
@@ -224,9 +225,9 @@ on the workshop date: <span class="hl">8th December 2026</span>.
 
 <div class="panel-discussion-section">
   <img class="invited-talks-float-photo panel-discussion-photo" src="assets/img/speaker-yee-why-teh-square.png" height="170" width="170">
-  <h3 class="panel-discussion-title">Panel Discussion</h3>
+  <h3 id="panel-discussion" class="panel-discussion-title">Panel Discussion</h3>
   <div class="invited-talks-meta">
-    <span class="sl">Moderator:</span> Prof. <a href="https://www.stats.ox.ac.uk/~teh" target="_blank" rel="noopener noreferrer">Yee Whye Teh</a>
+    <span class="sl">Moderator:</span> Prof. <a href="#organizer-yee-whye-teh">Yee Whye Teh</a>
   </div>
   <div class="invited-talks-abstract">
     The panel discussion will bring together all speakers to address the questions WQ1-WQ3, and the questions from the audience.
@@ -345,27 +346,27 @@ All deadlines are subject to anywhere on earth time zone.
 {: #papers}
 
 1. <a href="https://openreview.net/forum?id=qGAcrawS1J" target="_blank" rel="noopener noreferrer"><span class="sl accepted-paper-title">Stein Diffusion Guidance: Training-Free Posterior Correction for Sampling Beyond High-Density Regions</span></a><br>
-   Van Khoa Nguyen, Lionel Blondé, and Alexandros Kalousis
-2. <a href="https://openreview.net/forum?id=KuWsjQzM3R" target="_blank" rel="noopener noreferrer"><span class="sl accepted-paper-title">Automatic Configuration of LLM-Generated Component Libraries Improves Automatic Algorithm Discovery</span></a><br>
+   <span class="sl lightning-talk-label">[Lightning Talk]</span> Van Khoa Nguyen, Lionel Blondé, and Alexandros Kalousis
+2. <a href="https://openreview.net/forum?id=LAee56e4tJ" target="_blank" rel="noopener noreferrer"><span class="sl accepted-paper-title">Scoring each decision, not just the loop: testing agents’ scientific judgement in simulation discovery loops</span></a><br>
+   <span class="sl lightning-talk-label">[Lightning Talk]</span> Rohit Pillai, Andreas Hermann, Marcin Kirsz, Thejas Hulikal Chakrapani, and Fengxiang He
+3. <a href="https://openreview.net/forum?id=L0sQqc3ID0" target="_blank" rel="noopener noreferrer"><span class="sl accepted-paper-title">Prior Beliefs as Virtual Observations for Amortized Surrogates</span></a><br>
+   <span class="sl lightning-talk-label">[Lightning Talk]</span> Nasrulloh Loka, Cen-You Li, and Luigi Acerbi
+4. <a href="https://openreview.net/forum?id=KuWsjQzM3R" target="_blank" rel="noopener noreferrer"><span class="sl accepted-paper-title">Automatic Configuration of LLM-Generated Component Libraries Improves Automatic Algorithm Discovery</span></a><br>
    Guorui Quan, Raúl Martín-Santamaría, and Manuel López-Ibáñez
-3. <a href="https://openreview.net/forum?id=o28FU61DJX" target="_blank" rel="noopener noreferrer"><span class="sl accepted-paper-title">Provenance is cheap, intent is not: a preliminary audit of a language-model agent over a verified pharmacokinetic engine</span></a><br>
+5. <a href="https://openreview.net/forum?id=o28FU61DJX" target="_blank" rel="noopener noreferrer"><span class="sl accepted-paper-title">Provenance is cheap, intent is not: a preliminary audit of a language-model agent over a verified pharmacokinetic engine</span></a><br>
    Abdallah Ragued and Ilias El badaoui
-4. <a href="https://openreview.net/forum?id=uXLOzXDzyR" target="_blank" rel="noopener noreferrer"><span class="sl accepted-paper-title">Steering Flexible-Size Molecular Generation via RL on Trans-Dimensional Flows</span></a><br>
+6. <a href="https://openreview.net/forum?id=uXLOzXDzyR" target="_blank" rel="noopener noreferrer"><span class="sl accepted-paper-title">Steering Flexible-Size Molecular Generation via RL on Trans-Dimensional Flows</span></a><br>
    Adrien Goldszal, Malte Franke, and Andreas Krause
-5. <a href="https://openreview.net/forum?id=L0sQqc3ID0" target="_blank" rel="noopener noreferrer"><span class="sl accepted-paper-title">Prior Beliefs as Virtual Observations for Amortized Surrogates</span></a><br>
-   Nasrulloh Loka, Cen-You Li, and Luigi Acerbi
-6. <a href="https://openreview.net/forum?id=vctFlJLxO9" target="_blank" rel="noopener noreferrer"><span class="sl accepted-paper-title">Parent-of-Origin Attribution via Identified Parental Representations from Sibling Comparison</span></a><br>
+7. <a href="https://openreview.net/forum?id=vctFlJLxO9" target="_blank" rel="noopener noreferrer"><span class="sl accepted-paper-title">Parent-of-Origin Attribution via Identified Parental Representations from Sibling Comparison</span></a><br>
    Zhang Wan, Dmitry Kangin, and Samuel Kaski
-7. <a href="https://openreview.net/forum?id=cyb8cFu0cu" target="_blank" rel="noopener noreferrer"><span class="sl accepted-paper-title">Amortized Batch Black-box Optimization with Privileged Information</span></a><br>
+8. <a href="https://openreview.net/forum?id=cyb8cFu0cu" target="_blank" rel="noopener noreferrer"><span class="sl accepted-paper-title">Amortized Batch Black-box Optimization with Privileged Information</span></a><br>
    Quoc-Anh Hoang Nguyen, Xinyu Zhang, Daolang Huang, Julien Martinelli, and Samuel Kaski
-8. <a href="https://openreview.net/forum?id=bXbaHRjwyV" target="_blank" rel="noopener noreferrer"><span class="sl accepted-paper-title">BANmyBED: Batched, Amortized and Non-myopic Bayesian Experimental Design for Lab-in-the-Loop CRISPR Screens</span></a><br>
+9. <a href="https://openreview.net/forum?id=bXbaHRjwyV" target="_blank" rel="noopener noreferrer"><span class="sl accepted-paper-title">BANmyBED: Batched, Amortized and Non-myopic Bayesian Experimental Design for Lab-in-the-Loop CRISPR Screens</span></a><br>
    Raphaël Rubrice, Xiaotong Fu, Alessandro Palma, Lorenzo Consoli, Fabian J Theis, and Guy Wolf
-9. <a href="https://openreview.net/forum?id=LAee56e4tJ" target="_blank" rel="noopener noreferrer"><span class="sl accepted-paper-title">Scoring each decision, not just the loop: testing agents’ scientific judgement in simulation discovery loops</span></a><br>
-   Rohit Pillai, Andreas Hermann, Marcin Kirsz, Thejas Hulikal Chakrapani, and Fengxiang He
 10. <a href="https://openreview.net/forum?id=KIWf0hPBau" target="_blank" rel="noopener noreferrer"><span class="sl accepted-paper-title">Semi-Automatic Construction and Evaluation of a Botanical Knowledge Graph from Multilingual Texts and Herbarium Images</span></a><br>
    Jintao Ma, nicolas turenne, Thomas Haevermans, Eric Chenin, and Edi Prifti
 11. <a href="https://openreview.net/forum?id=SZEkDc3WWo" target="_blank" rel="noopener noreferrer"><span class="sl accepted-paper-title">Active learning sampling with high-throughput sample fabrication</span></a><br>
-   Armi Tiihonen, Alexander E. Siemenn, Jackson Kay, Brianna Adewinmbi, Basita Das, Eunice I Aissi, and Tonio Buonassisi
+   Armi Tiihonen, Alexander E. Siemenn, Jackson Kay, Brianna Adewinmbi, Basita Das, Eunice I Aissi, and Tonio Buonassisi\
 12. <a href="https://openreview.net/forum?id=aQDweCKBe9" target="_blank" rel="noopener noreferrer"><span class="sl accepted-paper-title">Goal–Discovery Co-Formation: Scientific Exploration Without Requiring Objective Convergence</span></a><br>
    Towako Ikegami
 13. <a href="https://openreview.net/forum?id=tFYqzah1lN" target="_blank" rel="noopener noreferrer"><span class="sl accepted-paper-title">Future Discovery Loops with World Models of the Human</span></a><br>
@@ -415,7 +416,7 @@ for more information, please check <a href="https://ellis-unconference.github.io
         <br> <br> <a href="https://www.stats.ox.ac.uk/people/chris-holmes" target="_blank" rel="noopener noreferrer">Chris Holmes</a> 
         <br> Professor <br> University of Oxford <br> ELLIS Unit Oxford
     </td>
-    <td style="text-align:center; vertical-align: top">
+    <td id="organizer-yee-whye-teh" style="text-align:center; vertical-align: top">
         <img src="assets/img/speaker-yee-why-teh-square.png" height="150" width="150">
         <br> <br> <a href="https://www.stats.ox.ac.uk/~teh" target="_blank" rel="noopener noreferrer">Yee Whye Teh</a> 
         <br> Professor <br> University of Oxford <br> Deepmind <br> ELLIS Unit Oxford
