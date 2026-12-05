@@ -91,7 +91,8 @@ on the workshop date: <span class="hl">8th December 2026</span>.
         <tr>
             <td style="text-align: left; padding: 9px 4px"> &nbsp;&nbsp;14:55~15:15 </td>
             <td style="text-align: left; padding: 9px 8px 9px 40px;">Invited talk 3: 
-            <a href="https://experts.exeter.ac.uk/41016-andrew-howes" target="_blank" rel="noopener noreferrer">Andrew Howes</a> </td>
+            <a href="https://experts.exeter.ac.uk/41016-andrew-howes" target="_blank" rel="noopener noreferrer">Andrew Howes</a>,
+            Towards Discovery Loops for Cognitive Science </td>
         </tr>
         <tr>
             <td style="text-align: left; padding: 9px 4px"> &nbsp;&nbsp;15:15~15:35 </td>
@@ -190,6 +191,17 @@ on the workshop date: <span class="hl">8th December 2026</span>.
                  by Prof. <a href="https://www.stats.ox.ac.uk/people/tom-rainforth" target="_blank" rel="noopener noreferrer">Tom Rainforth</a>
                </div>
                <div class="invited-talks-abstract"><span class="sl">Abstract:</span> Bayesian Experimental Design (BED) has traditionally targeted designs which maximise reductions in uncertainty.  However, the resulting expected uncertainty reduction or expected information gain frameworks are inherently doubly-intractable, while constructing uncertainties that are tailored to downstream tasks of interest can be challenging.  In this talk I will show how returning to first-principles decision theory reveals an alternative foundational formulation BED: minimising the expected future loss incurred by a downstream decision maker that uses the data we gather.  I will then explain how this new framework opens up plethora of ways to improve and extend BED.  In particular, by jointly learning both a design policy and a downstream action policy we arrive at a singly-intractable, practical, and easily customisable framework for BED that targets the exact underlying expected future loss.  It also provides the key for constructing robust experimental design strategies that actually work and come with the first meaningful guarantees on their performance, and for gathering data that is suitable for external decision makers who follow their own decision rules instead of our own. 
+            </div>
+            </td>
+        </tr>
+        <tr>
+            <td class="invited-talks-description" style="text-align: left; padding: 20px 8px;">
+               <img class="invited-talks-float-photo" src="assets/img/speaker-andrew-howes.jpeg" height="170" width="170">
+               <div class="invited-talks-meta">
+                 <span class="sl">Towards Discovery Loops for Cognitive Science</span><br>
+                 by Prof. <a href="https://experts.exeter.ac.uk/41016-andrew-howes" target="_blank" rel="noopener noreferrer">Andrew Howes</a>
+               </div>
+               <div class="invited-talks-abstract"><span class="sl">Abstract:</span> Artificial intelligence offers an opportunity to transform the process of scientific knowledge generation. Cognitive science provides a particularly challenging domain in which to explore this opportunity. Human behaviour is the product of adaptive, goal-driven and resource-bounded cognitive mechanisms that cannot be directly observed, and multiple competing theories can often account for the same empirical observations creating a severe identifiability problem. In this talk, I will explore steps towards AI-driven discovery loops that integrate surrogate computational models, Bayesian inference, amortized optimal experimental design and empirical observation. At the heart of these loops is the interaction between spaces of forward models that simulate cognition and inverse models that infer probability distributions over those models. By maintaining uncertainty over competing explanations, an AI system can actively design experiments that discriminate between theories, update beliefs in response to new evidence, and progressively refine understanding of human cognition. Recent advances in computational rationality, reinforcement learning and neural surrogate modelling provide foundations for this approach. However, substantial challenges remain, including the computational complexity of simulating cognition, identifiability, automatic generation of plausible model structures, and the determination of scientific objectives. I will discuss the cost and benefits of future discovery loops that incorporate computational models of the scientists themselves; models potentially discovered through discovery loops for cognitive science. This approach promises stronger alignment with human scientific objectives and better explainability but may risk unnecessarily limiting scientific progress to what humans can imagine and understand (the bitter lesson). 
             </div>
             </td>
         </tr>
