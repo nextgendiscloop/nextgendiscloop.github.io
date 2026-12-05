@@ -4,7 +4,13 @@ html {
 
 body {
     color: $text-color;
-    font-weight: 200;
+    font-weight: 100;
+}
+
+@include media-query($on-palm) {
+    body {
+        font-weight: 400;
+    }
 }
 
 abbr {
