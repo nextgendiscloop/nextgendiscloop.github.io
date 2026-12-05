@@ -124,10 +124,8 @@ html {
   text-align: justify;
 }
 
-@media (max-width: 600px) {
-  .wq2-question {
-    text-align: left;
-  }
+.submission-question-list > .wq2-question {
+  text-align: left;
 }
 
 
