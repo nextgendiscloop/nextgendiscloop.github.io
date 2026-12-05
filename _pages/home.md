@@ -30,7 +30,7 @@ adaptive experimentation and human steering to optimise, automate, and coordinat
 {: .text-justify}
 <div class="submission-topic-grid submission-question-list">
   <div><span class="sl">WQ1.</span> How can generative models be directed towards useful novel hypotheses, among the massive number of alternatives?</div>
-  <div><span class="sl">WQ2.</span> How can automatic experimental design be generalised to <span class="wq-case-group"><span class="wq-case-brace">{</span><span class="wq-case-lines"><span>remain effective under model misspecification and</span><span>maximise downstream utility?</span></span></span></div>
+  <div class="wq2-question"><span class="sl">WQ2.</span> How can automatic experimental design be generalised to <span class="wq-case-group"><span class="wq-case-brace">{</span><span class="wq-case-lines"><span>remain effective under model misspecification and</span><span>maximise downstream utility?</span></span></span></div>
   <div><span class="sl">WQ3.</span> How can AI help scientists steer when they cannot yet fully specify the goal themselves?</div>
 </div>
 
