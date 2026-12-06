@@ -353,7 +353,7 @@ and three selected contributions will be invited to give lightning talks.
         </tr>
         <tr>
             <td style="text-align: left; padding: 12px 4px"> &nbsp;&nbsp;&nbsp; 8 December 2026 </td>
-            <td style="text-align: left; padding: 12px 8px 12px 40px;">Workshop date: <span class="hl">our session time: 14:00 to 16:00</span></td>
+            <td style="text-align: left; padding: 12px 8px 12px 40px;">Workshop date: <span class="hl">our session time: 14:00 to 18:30</span></td>
         </tr>
     </tbody>
 </table>
