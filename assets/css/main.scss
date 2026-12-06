@@ -280,3 +280,85 @@ h2 strong, h3 strong, h4 strong {
   color: $theme-color;
   text-decoration: underline;
 }
+
+.slido-link {
+  color: #2e7d32;
+}
+
+.panel-discussion-section a:hover .slido-link,
+.panel-discussion-section a:focus .slido-link {
+  color: $theme-color;
+}
+
+.audience-questions-section {
+  position: relative;
+  display: flow-root;
+}
+
+.audience-questions-qr {
+  display: block;
+  float: left;
+  width: 140px;
+  height: auto;
+  margin: 0 1.5em 0.5em 0;
+}
+
+.audience-questions-logo {
+  display: block;
+  position: absolute;
+  top: calc(106px + 0.2em);
+  left: calc(140px + 1em);
+  width: 115px;
+  height: auto;
+}
+
+.audience-questions-copy {
+  margin: 0;
+  text-align: justify;
+}
+
+@media (max-width: 1024px) {
+  .audience-questions-section > a:first-of-type {
+    display: block;
+    float: left;
+    width: 140px;
+    margin: 0 1.5em 0.5em 0;
+  }
+
+  .audience-questions-section > a:nth-of-type(2) {
+    display: block;
+    float: left;
+    clear: left;
+    width: 115px;
+    margin: 0.2em 0 0;
+  }
+
+  .audience-questions-qr {
+    float: none;
+    width: 100%;
+    margin: 0;
+  }
+
+  .audience-questions-logo {
+    position: static;
+    float: none;
+    width: 100%;
+    margin: 0;
+  }
+
+  .audience-questions-section > p {
+    margin: 0;
+  }
+}
+
+@media (max-width: 600px) {
+  .audience-questions-section > a:first-of-type {
+    width: 110px;
+  }
+}
+
+@media (max-width: 380px) {
+  .audience-questions-section > a:first-of-type {
+    width: 90px;
+  }
+}

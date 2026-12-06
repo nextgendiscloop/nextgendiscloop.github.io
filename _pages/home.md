@@ -9,15 +9,33 @@ description:
 social: true
 ---
 
-
 <!-- <td style="text-align:center"><img src="assets/img/workshop-votes.png" height="170"></td> <br />
 <td style="text-align:justify"><a href="https://bit.ly/bugs-orals" target="_blank" rel="noopener noreferrer">Vote Best Oral</a> | <a href="https://bit.ly/bugs-posters" target="_blank" rel="noopener noreferrer">Vote Best Poster</a></td> <br /> -->
 
 <p style="margin-top:-30px;font-size:large">ELLIS UnConference 2026 Workshop on December 8, at 14:00~16:00 in Paris</p>
 
+<div style="height: 1.5em;"></div>
+
+<div class="audience-questions-section">
+  <a href="https://app.sli.do/event/ky1uShZqpYA9UQKkFV5DdD/live/questions" target="_blank" rel="noopener noreferrer"><img class="audience-questions-qr" src="assets/img/panel-slido-QR.png" alt="Open Slido audience questions"></a>
+  <a href="https://app.sli.do/event/ky1uShZqpYA9UQKkFV5DdD/live/questions" target="_blank" rel="noopener noreferrer"><img class="audience-questions-logo" src="assets/img/panel-slido.png" alt="Open Slido audience questions"></a>
+  <p class="audience-questions-copy">
+    <span class="sl lightning-talk-label">Audience Questions:</span>
+    <span class="hl">Please click <a href="https://app.sli.do/event/ky1uShZqpYA9UQKkFV5DdD/live/questions" target="_blank" rel="noopener noreferrer"><span class="sl slido-link">Slido</span></a>
+    or scan the QR code on the left. Enter your question and click “Send.”</span>
+    You may ask about the invited talks or the workshop questions (WQ1–WQ3) below,
+    which the moderator has already posted on <a href="https://app.sli.do/event/ky1uShZqpYA9UQKkFV5DdD/live/questions" target="_blank" rel="noopener noreferrer"><span class="sl slido-link">Slido</span></a>.
+    During the panel discussion, the moderator will select questions from <a href="https://app.sli.do/event/ky1uShZqpYA9UQKkFV5DdD/live/questions" target="_blank" rel="noopener noreferrer"><span class="sl slido-link">Slido</span></a>
+    for the speakers to discuss and answer.
+  </p>
+</div>
+
+
+### About
+{: #about}
 How will the design-build-test-learn loops be run and steered in scientific discovery and development work, given the machine learning advances in generative models, sequential decision making, experimental design, human-AI collaboration, and advances in AI4Science in multiple domains?
 
-### Motivation and Scope 
+#### Motivation and Scope 
 {: #about}
 Generative model-based solutions have been rapidly transformed from passive tools into active collaborators in human decision-making and discovery. 
 AI-powered Design-Build-Test-Learn (DBTL) loops already generate hypotheses and candidate designs for scientific discovery, invoke computational tools, design experiments, and participate in increasingly automated laboratories, together with the human researcher in the loop. 
@@ -231,10 +249,25 @@ on the workshop date: <span class="hl">8th December 2026</span>.
   </div>
   <div class="invited-talks-abstract">
     The panel discussion will bring together all speakers to address the questions WQ1-WQ3, and the questions from the audience.
-    The questions from the audience will be collected from attendees via an online form, providing the opportunity for participants to engage in the workshop.
+    The questions from the audience will be collected from attendees online via <a href="https://app.sli.do/event/ky1uShZqpYA9UQKkFV5DdD/live/questions" target="_blank" rel="noopener noreferrer"><span class="sl slido-link">Slido</span></a> platform, providing the opportunity for participants to engage in the workshop.
   </div>
 </div>
 
+<div style="height: 1.5em;"></div>
+
+<div class="audience-questions-section">
+  <a href="https://app.sli.do/event/ky1uShZqpYA9UQKkFV5DdD/live/questions" target="_blank" rel="noopener noreferrer"><img class="audience-questions-qr" src="assets/img/panel-slido-QR.png" alt="Open Slido audience questions"></a>
+  <a href="https://app.sli.do/event/ky1uShZqpYA9UQKkFV5DdD/live/questions" target="_blank" rel="noopener noreferrer"><img class="audience-questions-logo" src="assets/img/panel-slido.png" alt="Open Slido audience questions"></a>
+  <p class="audience-questions-copy">
+    <span class="sl lightning-talk-label">Audience Questions:</span>
+    <span class="hl">Please click <a href="https://app.sli.do/event/ky1uShZqpYA9UQKkFV5DdD/live/questions" target="_blank" rel="noopener noreferrer"><span class="sl slido-link">Slido</span></a>
+    or scan the QR code on the left. Enter your question and click “Send.”</span>
+    You may ask about the invited talks or the workshop questions (WQ1–WQ3),
+    which the moderator has already posted on <a href="https://app.sli.do/event/ky1uShZqpYA9UQKkFV5DdD/live/questions" target="_blank" rel="noopener noreferrer"><span class="sl slido-link">Slido</span></a>.
+    During the panel discussion, the moderator will select questions from <a href="https://app.sli.do/event/ky1uShZqpYA9UQKkFV5DdD/live/questions" target="_blank" rel="noopener noreferrer"><span class="sl slido-link">Slido</span></a>
+    for the speakers to discuss and answer.
+  </p>
+</div>
 <div style="height: 0.5em;"></div>
 
 ### Call for Submissions
