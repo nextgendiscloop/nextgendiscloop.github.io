@@ -200,10 +200,33 @@ h2 strong, h3 strong, h4 strong {
   }
 }
 
+.workshop-date {
+  margin-top: -30px;
+  font-size: large;
+}
+
+@media (max-width: 800px) {
+  .workshop-date {
+    margin-top: 1em;
+  }
+}
+
 
 .program-schedule-table th,
 .program-schedule-table td {
   line-height: 1.5;
+}
+
+@media (max-width: 800px) {
+  .program-schedule-table th:first-child,
+  .program-schedule-table td:first-child {
+    width: 110px !important;
+  }
+
+  .program-schedule-table th:nth-child(2),
+  .program-schedule-table td:nth-child(2) {
+    padding-left: 8px !important;
+  }
 }
 
 .schedule-talk-grid {
@@ -251,6 +274,24 @@ h2 strong, h3 strong, h4 strong {
 #important-notes-list > li,
 #accepted-papers-list > li {
   margin-bottom: 0.5em;
+}
+
+.reviewer-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  column-gap: 1em;
+  row-gap: 0.5em;
+  text-align: left;
+}
+
+@media (max-width: 800px) {
+  .reviewer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .reviewer-grid > a:nth-child(odd) {
+    padding-left: 2em;
+  }
 }
 
 .accepted-paper-title {

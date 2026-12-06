@@ -12,7 +12,7 @@ social: true
 <!-- <td style="text-align:center"><img src="assets/img/workshop-votes.png" height="170"></td> <br />
 <td style="text-align:justify"><a href="https://bit.ly/bugs-orals" target="_blank" rel="noopener noreferrer">Vote Best Oral</a> | <a href="https://bit.ly/bugs-posters" target="_blank" rel="noopener noreferrer">Vote Best Poster</a></td> <br /> -->
 
-<p style="margin-top:-30px;font-size:large">ELLIS UnConference 2026 Workshop on December 8, at 14:00~16:00 in Paris</p>
+<p class="workshop-date">ELLIS UnConference 2026 Workshop on December 8, at 14:00~16:00 in Paris</p>
 
 <div style="height: 1.5em;"></div>
 
@@ -564,7 +564,7 @@ Neither the European Union nor the granting authority can be held responsible fo
 
 We sincerely appreciate the reviewers listed below for reviewing, evaluating, and commenting on the submissions. 
 
-<div style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); column-gap: 1em; row-gap: 0.5em; text-align: left;">
+<div class="reviewer-grid">
   <a style="padding-left: 2em;" href="https://openreview.net/profile?id=~Arpita_Soni1" target="_blank" rel="noopener noreferrer">Arpita Soni</a>
   <a href="https://openreview.net/profile?id=~Chirag_Arora1" target="_blank" rel="noopener noreferrer">Chirag Arora</a>
   <a href="https://openreview.net/profile?id=~Dylan_R_Ashley1" target="_blank" rel="noopener noreferrer">Dylan R. Ashley</a>
