@@ -88,10 +88,14 @@ on the workshop date: <span class="hl">8th December 2026</span>.
             <td style="text-align: left; padding: 9px 4px"> &nbsp;&nbsp;14:00 </td>
             <td style="text-align: left; padding: 9px 8px 9px 40px;">Opening</td>
         </tr>
-        <tr>
+        <tr id="schedule-talk-max">
             <td style="text-align: left; padding: 9px 4px"> &nbsp;&nbsp;14:00~14:20 </td>
-            <td style="text-align: left; padding: 9px 8px 9px 40px;">Invited talk 1: 
-            <a href="https://amlab.science.uva.nl/people/MaxWelling" target="_blank" rel="noopener noreferrer">Max Welling</a> </td>
+            <td style="text-align: left; padding: 9px 8px 9px 40px;">
+                <div>Invited talk 1:
+                    <a href="https://amlab.science.uva.nl/people/MaxWelling" target="_blank" rel="noopener noreferrer">Max Welling</a>,
+                    <a class="schedule-talk-anchor" href="#invited-talk-max-welling"><span class="sl schedule-talk-title schedule-talk-light">Living Through a Paradigm Shift</span></a>
+                </div>
+            </td>
         </tr>
         <tr>
             <td style="text-align: left; padding: 9px 4px"> &nbsp;&nbsp;14:20~14:40 </td>
@@ -202,6 +206,17 @@ on the workshop date: <span class="hl">8th December 2026</span>.
 {: .invited-talks-heading}
 <table class="invited-talks-table" style="border-collapse: collapse; width: 100%;">
     <tbody>
+        <tr>
+            <td class="invited-talks-description" style="text-align: left; padding: 20px 8px;">
+               <img class="invited-talks-float-photo" src="assets/img/speaker-max-welling-square.jpg" height="170" width="170">
+               <div id="invited-talk-max-welling" class="invited-talks-meta">
+                 <a class="invited-talk-title-link" href="#schedule-talk-max"><span class="sl">Living Through a Paradigm Shift</span></a><br>
+                 by Prof. <a href="https://amlab.science.uva.nl/people/MaxWelling" target="_blank" rel="noopener noreferrer">Max Welling</a>
+               </div>
+               <div class="invited-talks-abstract"><span class="sl">Abstract:</span> Science is changing before our eyes at a pace that is hard to fathom. In this talk I will report on how materials discovery is transforming from “scientists reading and discussing papers, and proposing and analysing experiments” to “a fully automated closed-loop platform involving agents reasoning about literature, generating novel candidate materials using generative models, analysing candidate materials with AI accelerated surrogate models, designing experiments using digital twins and testing materials in self-driving labs.” The challenge we face is how to shape this new future together in a responsible manner.
+               </div>
+            </td>
+        </tr>
         <tr>
             <td class="invited-talks-description" style="text-align: left; padding: 20px 8px;">
                <img class="invited-talks-float-photo" src="assets/img/speaker-tom-rainforth-square.jpg" height="170" width="170">
@@ -399,7 +414,7 @@ All deadlines are subject to anywhere on earth time zone.
 10. <a href="https://openreview.net/forum?id=KIWf0hPBau" target="_blank" rel="noopener noreferrer"><span class="sl accepted-paper-title">Semi-Automatic Construction and Evaluation of a Botanical Knowledge Graph from Multilingual Texts and Herbarium Images</span></a><br>
    Jintao Ma, nicolas turenne, Thomas Haevermans, Eric Chenin, and Edi Prifti
 11. <a href="https://openreview.net/forum?id=SZEkDc3WWo" target="_blank" rel="noopener noreferrer"><span class="sl accepted-paper-title">Active learning sampling with high-throughput sample fabrication</span></a><br>
-   Armi Tiihonen, Alexander E. Siemenn, Jackson Kay, Brianna Adewinmbi, Basita Das, Eunice I Aissi, and Tonio Buonassisi\
+   Armi Tiihonen, Alexander E. Siemenn, Jackson Kay, Brianna Adewinmbi, Basita Das, Eunice I Aissi, and Tonio Buonassisi
 12. <a href="https://openreview.net/forum?id=aQDweCKBe9" target="_blank" rel="noopener noreferrer"><span class="sl accepted-paper-title">Goal–Discovery Co-Formation: Scientific Exploration Without Requiring Objective Convergence</span></a><br>
    Towako Ikegami
 13. <a href="https://openreview.net/forum?id=tFYqzah1lN" target="_blank" rel="noopener noreferrer"><span class="sl accepted-paper-title">Future Discovery Loops with World Models of the Human</span></a><br>
