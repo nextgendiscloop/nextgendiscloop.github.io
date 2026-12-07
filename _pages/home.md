@@ -16,6 +16,10 @@ social: true
 
 <div style="height: 1.5em;"></div>
 
+<span class="sl lightning-talk-label">Livestreaming:</span> On 8th Dec, <span class="hl">we livestream the workshop for 14:00~16:00 
+through <a href="https://zoom.us/j/93636233425" target="_blank" rel="noopener noreferrer"><span class="sl">Zoom link</span></a>
+(<a href="https://zoom.us/j/93636233425" target="_blank" rel="noopener noreferrer"><span class="sl">https://zoom.us/j/93636233425</span></a>)</span>.
+
 <div class="audience-questions-section">
   <a href="https://app.sli.do/event/ky1uShZqpYA9UQKkFV5DdD/live/questions" target="_blank" rel="noopener noreferrer"><img class="audience-questions-qr" src="assets/img/panel-slido-QR.png" alt="Open Slido audience questions"></a>
   <a href="https://app.sli.do/event/ky1uShZqpYA9UQKkFV5DdD/live/questions" target="_blank" rel="noopener noreferrer"><img class="audience-questions-logo" src="assets/img/panel-slido.png" alt="Open Slido audience questions"></a>
@@ -368,7 +372,7 @@ and three selected contributions will be invited to give lightning talks.
         </tr>
         <tr>
             <td style="text-align: left; padding: 12px 4px"> &nbsp;&nbsp;&nbsp; 8 December 2026 </td>
-            <td style="text-align: left; padding: 12px 8px 12px 40px;">Workshop date: <span class="hl">our session time: 14:00 to 18:30</span></td>
+            <td style="text-align: left; padding: 12px 8px 12px 40px;">Workshop date - <span class="hl">our session: 14:00 to 16:00</span> and <span class="hl">poster: 16:30 to 18:30</span></td>
         </tr>
     </tbody>
 </table>
