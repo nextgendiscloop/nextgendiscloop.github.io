@@ -16,10 +16,18 @@ social: true
 
 <div style="height: 1.5em;"></div>
 
-<span class="sl lightning-talk-label">Livestreaming:</span> 
-<span class="hl">We livestream the workshop through <a href="https://zoom.us/j/93636233425" target="_blank" rel="noopener noreferrer"><span class="sl">Zoom link</span></a>
-(<a href="https://zoom.us/j/93636233425" target="_blank" rel="noopener noreferrer"><span class="sl">https://zoom.us/j/93636233425</span></a>)</span>
-on 8 Dec, 14:00~16:00 (CET).
+<div class="livestreaming-note">
+  <span class="sl lightning-talk-label">Livestreaming:</span>
+  <div>
+    <span class="hl">
+    Join using the 
+    <a href="https://zoom.us/j/93636233425" target="_blank" rel="noopener noreferrer"><span class="sl">Zoom link</span></a>
+    (<a href="https://zoom.us/j/93636233425" target="_blank" rel="noopener noreferrer"><span class="sl">https://zoom.us/j/93636233425</span></a>)</span>.
+    <br>The workshop will be livestreamed on 8 Dec from 14:00 to 16:00 CET.
+  </div>
+</div>
+
+<div style="height: 1.5em;"></div>
 
 <div class="audience-questions-section">
   <a href="https://app.sli.do/event/ky1uShZqpYA9UQKkFV5DdD/live/questions" target="_blank" rel="noopener noreferrer"><img class="audience-questions-qr" src="assets/img/panel-slido-QR.png" alt="Open Slido audience questions"></a>

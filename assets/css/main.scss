@@ -205,6 +205,13 @@ h2 strong, h3 strong, h4 strong {
   font-size: large;
 }
 
+.livestreaming-note {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  column-gap: 0.4em;
+  align-items: start;
+}
+
 @media (max-width: 800px) {
   .workshop-date {
     margin-top: 1em;
