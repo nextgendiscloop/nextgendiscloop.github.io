@@ -141,16 +141,12 @@ on the workshop date: <span class="hl">8th December 2026</span>.
             <td style="text-align: left; padding: 9px 8px 9px 40px;"> <a class="schedule-panel-link" href="#panel-discussion">Panel discussion</a> with all invited speakers (moderator: <a href="#organizer-yee-whye-teh">Yee Whye Teh</a>)</td>
         </tr>
         <tr>
-            <td style="text-align: left; padding: 9px 4px"> &nbsp;&nbsp;16:00~16:30 </td>
-            <td style="text-align: left; padding: 9px 8px 9px 40px;"> Coffee Break </td>
+            <td style="text-align: left; padding: 9px 4px"> &nbsp;&nbsp;16:00 </td>
+            <td style="text-align: left; padding: 9px 8px 9px 40px;"> Closing remarks </td>
         </tr>
         <tr>
-            <td style="text-align: left; padding: 9px 4px"> &nbsp;&nbsp;16:30–18:30 </td>
+            <td style="text-align: left; padding: 9px 4px"> &nbsp;&nbsp;16:00–18:30 </td>
             <td style="text-align: left; padding: 9px 8px 9px 40px;"> Poster session </td>
-        </tr>
-        <tr>
-            <td style="text-align: left; padding: 9px 4px"> &nbsp;&nbsp;18:30 </td>
-            <td style="text-align: left; padding: 9px 8px 9px 40px;"> Closing </td>
         </tr>
     </tbody>
 </table>
@@ -381,7 +377,7 @@ and three selected contributions will be invited to give lightning talks.
         </tr>
         <tr>
             <td style="text-align: left; padding: 12px 4px"> &nbsp;&nbsp;&nbsp; 8 December 2026 </td>
-            <td style="text-align: left; padding: 12px 8px 12px 40px;">Workshop date - <span class="hl">our session: 14:00 to 16:00</span> and <span class="hl">poster: 16:30 to 18:30</span></td>
+            <td style="text-align: left; padding: 12px 8px 12px 40px;">Workshop date - <span class="hl">our session: 14:00 to 16:00</span> and <span class="hl">poster: 16:00 to 18:30</span></td>
         </tr>
     </tbody>
 </table>
